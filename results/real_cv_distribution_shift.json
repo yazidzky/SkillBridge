@@ -1,0 +1,10 @@
+{
+  "n_real_cvs": 43,
+  "real_words_mean": 445.4651162790698,
+  "real_words_median": 453.0,
+  "real_words_min": 122,
+  "real_words_max": 1128,
+  "real_tokens_mean": 766.2558139534884,
+  "share_of_tokens_kept_at_128": 0.2138761339964665,
+  "synthetic_words_mean": 20.74685666387259
+}

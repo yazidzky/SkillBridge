@@ -1,0 +1,13 @@
+{
+  "match_threshold": 0.5043556690216064,
+  "gap_threshold": 0.3671,
+  "sbert": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "max_tokens": 128,
+  "clusters": [
+    "Programmer",
+    "Data",
+    "Cyber Security",
+    "Finance"
+  ],
+  "trained_on": "skillbridge_v2 protocol"
+}

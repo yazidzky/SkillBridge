@@ -1,0 +1,6 @@
+.env
+__pycache__/
+*.pyc
+results/embedding_cache.npz
+data/real_cv/model_scores_HIDDEN_from_annotators.csv
+real_cv_private/

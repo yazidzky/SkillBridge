@@ -1,0 +1,16 @@
+{
+  "selected_model": "SkillBridge-EW (element-wise interaction + MLP)",
+  "validation_auc": {
+    "Keyword overlap (ATS-style)": 0.5875857620006512,
+    "TF-IDF cosine": 0.6920496063087072,
+    "TF-IDF + Logistic Regression": 0.7513173284458539,
+    "TF-IDF + XGBoost": 0.9092309454619995,
+    "SBERT cosine (no training)": 0.79814729962741,
+    "SkillBridge-EW (element-wise interaction + MLP)": 0.9584544150097066,
+    "SkillBridge-12 (12 relational features + MLP)": 0.8095963006282181,
+    "SkillBridge-Hybrid (12 features + element-wise + MLP)": 0.890800405146323,
+    "SkillBridge: cosine only": 0.79814729962741,
+    "SkillBridge: 6 global only": 0.8013034618306344,
+    "SkillBridge: 6 chunks only": 0.8060964875260754
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "train": {
+    "pairs": 9154,
+    "by_kind": {
+      "positive": 3816,
+      "easy_negative": 3816,
+      "hard_negative": 1522
+    },
+    "unique_jobs": 1505,
+    "unique_cvs": 1908
+  },
+  "val": {
+    "pairs": 1172,
+    "by_kind": {
+      "easy_negative": 478,
+      "positive": 478,
+      "hard_negative": 216
+    },
+    "unique_jobs": 190,
+    "unique_cvs": 239
+  },
+  "test": {
+    "pairs": 1162,
+    "by_kind": {
+      "easy_negative": 478,
+      "positive": 478,
+      "hard_negative": 206
+    },
+    "unique_jobs": 191,
+    "unique_cvs": 239
+  },
+  "test_jobs_seen_in_train": 0.0
+}

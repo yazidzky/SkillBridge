@@ -1,0 +1,2481 @@
+cv_id,n_words,text
+RCV001,326,"[NAME] Bandung, Indonesia | [EMAIL]
+ [PHONE] | [URL]
+WORKING EXPERIENCE
+Bawaslu Provinsi Jawa Barat, Bandung August 2025– Present
+Web Developer
+ • Developed and maintained the SIWASDATIF web application using Laravel and MySQL.
+ • Implemented features based on user requirements.
+ • Conducted application testing and bug fixing.
+Pramuka UIN SGD, Bandung Januari 2026 – Present
+Web Developer
+ • Developed and maintained the OKKA web application using Laravel and MySQL.
+ • Implemented features based on user requirements.
+ • Conducted application testing and bug fixing.
+Pramuka UIN SGD, Bandung Jan – Jun 2022
+Web Developer
+ • Conducted a comprehensive market analysis for the renewable energy sector.
+ • Developed a predictive model that increased solar panel sales by 22% through optimized pricing and
+ distribution strategies.
+EDUCATION
+UIN Sunan Gunung Djati, Bandung Aug 2023 – Oct
+Present
+Informatic Engineering
+GPA 3.81 of 4.00
+ACHIEVEMENTS
+Finalis Bakti BCA 2026, Smart ecotourism project, Jakarta Aug 2026
+LEADERSHIP ACTIVITIES
+Gerakan Pramuka UIN SGD Nov 2025 – Nove 2026
+President
+ • Led and coordinated the Scout Council members in planning and implementing organizational work
+ programs.
+ • Planned and supervised scouting activities and member development initiatives.
+ • Coordinated task assignments, activity evaluations, and communication among members
+ • Oversaw organizational coordination and the implementation of work programs to ensure alignment with
+ organizational objectives.
+Leader in RM Event and Wedding Organizer Oct 2018
+Leader
+ • Coordinated the team in planning and organizing events according to client requirements.
+ • Assigned tasks and supervised team members’ performance to ensure smooth event operations.
+ • Collaborated with clients, vendors, and relevant stakeholders throughout the event preparation and
+ execution process.
+ • Ensured event requirements were properly prepared and assisted in resolving on-site operational issues.
+CERTIFICATIONS
+Kursus Mahir Dasar Sep 2024
+Pramuka Penegak
+Protokol converence Okt 2026
+Narasumber
+LANGUAGES AND SKILLS
+• Bahasa Indonesia (Native), and English (Professional Working Proficiency).
+• Ms. Excel (Excel Skills for Business Specialization by Teachers).
+• ChatGPT, Ms. Access, Ms. Power BI, Ms. PowerPoint, Ms. Teams, Adobe Photoshop, Capcut."
+RCV002,756,"[NAME] Bandung | [EMAIL]
+ [PHONE] | [URL]
+ PROFESSIONAL SUMMARY
+ Product Engineer with end-to-end hardware and software expertise: custom PCB design, 3D/CAD
+ modeling, embedded firmware, and web/mobile applications. Experienced in taking products from
+ concept to prototype to manufacturing-ready design, with a strong foundation in electronics, simulation,
+ and rapid prototyping.
+ WORKING EXPERIENCE
+ Siemens Indonesia, Jakarta Jan 2028 – Present
+ Senior Product Engineer
+ • Lead a team of 3 engineers and 8 interns in developing industrial IoT and automation products from
+ concept to production readiness, improving on-time delivery by 25%.
+ • Design multilayer custom PCBs in KiCad and Altium Designer, covering power management, sensor
+ interfacing, and wireless modules (ESP32, STM32).
+ • Reduced bill-of-materials cost by 18% through component optimization and design-for-manufacturing
+ (DFM) reviews.
+ • Develop embedded firmware in C++ and MicroPython, plus web dashboards and mobile apps for real-time
+ device monitoring.
+ • Cut prototype iteration time by 30% by integrating 3D-printed enclosure design with PCB layout in a single
+ workflow.
+ Robert Bosch Indonesia, Jakarta Jul 2027 – Dec 2028
+ Product Engineer
+ • Delivered 8 hardware projects within budget and 2 weeks ahead of schedule, covering PCB, enclosure,
+ and firmware.
+ • Led development of a smart energy-monitoring device, from schematic capture and circuit simulation to
+ field testing.
+ • Built 3D models and enclosures in Fusion 360 and SolidWorks; produced fabrication-ready files for 3D
+ printing and CNC.
+ • Wrote Python test scripts to validate sensors, communication protocols (I2C, SPI, UART, CAN), and
+ power stability, reducing defects found in testing by 20%.
+PT Len Industri (Persero), Bandung Jan 2027– Jul 2027
+Electronics Engineering Intern
+ • Assembled, soldered, and debugged prototype boards (SMD and through-hole); used oscilloscope,
+ multimeter, and logic analyzer for troubleshooting.
+ • Developed a sensor-based environmental monitoring prototype with LoRa and MQTT connectivity.
+LPM UIN Sunan Gunung Djati Bandung, Bandung Aug 2026– Okt 2026
+Fullstack Developer Intern
+ • Planning and analysis requirements, UI/UX design, database and data architecture design, back-end
+ development, front-end development, unit and integration testing, deployment and maintenance.
+ EDUCATION
+ UIN Sunan Gunung Djati Bandung, Bandung Aug 2017 – Oct 2021
+ Bachelor of Science, Informatics Engineering
+ GPA 3.85 of 4.00
+ Honors: Cumlaude
+ PROJECTS
+ • Smart Route-Optimizing Delivery Robot: autonomous robot with custom PCB, ESP32 firmware, and
+ graph-based pathfinding (A*/Dijkstra).
+ • Custom Motor Driver & BMS Board: 4-layer PCB with thermal simulation and protection circuits,
+ fabricated and tested.
+ • IoT Smart Home Platform: ESP32 nodes, MQTT broker, and a React web dashboard with a companion
+ mobile app.
+ • IoT-Based Smart Waste Bin: Developed an IoT smart waste bin prototype integrating electronic
+ hardware, sensors, and the Blynk platform.
+ • Campus Facility Reporting System: Designed the system around practical campus needs, emphasizing
+ structured reports and transparent status tracking.
+ ACHIEVEMENTS
+ Top 10 Hackathon, Bandung Nov 2026
+ 5th Hackathon Project - Year 2026/2027.
+ Photography Winner, Bandung Feb 2023
+ 1st Students with The Best Photo - Year 2023/2024.
+ LEADERSHIP & TEAM EXPERIENCE
+ Si-BLO — Field Rental Website Project, Bandung Sep - Oct 2019
+ Project Team Lead
+ • Led a student development team in building a web-based sports field rental platform as part of a Software
+ Engineering course project.
+ • Coordinated task allocation, development progress, and team collaboration to ensure project milestones
+ were completed on schedule.
+ • Facilitated technical discussions and helped align implementation decisions with the project requirements.
+Campus Facility Reporting Application, Bandung Jun - Jul 2026
+Project Team Lead
+• Led a team in developing a campus facility reporting application to help students report damaged facilities and
+ monitor the status of submitted reports.
+• Coordinated requirements analysis, feature development, and task distribution to maintain alignment between
+ team members.
+• Guided the team in translating campus facility reporting problems into practical software solutions.
+ CERTIFICATIONS
+ IELTS Academic Dec 2026
+ Band 7.5 / CEFR C1
+ Certified SolidWorks Associate (CSWA) Aug 2026
+ Dassault Systèmes
+ TICMI Nov 2025
+ Investment Manager Representative
+ LANGUAGES AND SKILLS
+ • Languages: Bahasa Indonesia (Native), English (Professional Working Proficiency), Arabic (Reading
+ Comprehension)
+ • PCB & Electronics: KiCad, EasyEDA, Altium Designer, schematic capture, multilayer layout, DFM/DFA,
+ Gerber generation, SMD soldering, wiring, power electronics, sensors/actuators, motor drivers
+ • Simulation & Test: LTspice, Proteus, Multisim, oscilloscope, logic analyzer, multimeter
+• 3D & CAD: Fusion 360, Onshape, SolidWorks, FreeCAD, AutoCAD, Blender, Ultimaker Cura/PrusaSlicer,
+ 3D printing & laser cutting
+• Programming (embedded): C, C++, MicroPython, Arduino, ESP-IDF, STM32 (HAL/CubeIDE),
+ FreeRTOS
+• Programming (software): Python, JavaScript/TypeScript, HTML/CSS, React, Node.js, Flutter, SQL,
+ Git/GitHub
+• Protocols & Connectivity: I2C, SPI, UART, CAN, Modbus, MQTT, Wi-Fi, Bluetooth/BLE, LoRa
+• Office & Productivity: Ms. Excel, Word, PowerPoint, Teams, Notion, Jira, Adobe Photoshop, Premiere
+ Pro, Figma
+• Passionate in: Embedded Systems, IoT, Robotics, Product Development, Sustainable Technology"
+RCV003,251,"[NAME] Game Developer | [EMAIL]
+ [PHONE] | [URL]
+WORKING EXPERIENCE
+Gemo Game, Bandung​ Dec 2025 – Present
+Leader​ ​ ​ ​ ​
+ •​ Mentored and developed a team of 5 associates and 20+ juniors, resulting in a 25% improvement in
+ game dev motivation.
+ •​ Oversees a game jam of 7 teams across the event.
+ •​ Successfully implemented a new game dev curriculum, including Basic Game Design, Game Artist,
+ Programmer, and Audio/Narrative Design
+ •​ Winning a Game Dev competition.
+EDUCATION
+UIN Sunan Gunung Djati Bandung, Bandung​ Aug 2023 – Present
+Bachelor of Engineering, Informatic Engineering
+GPA 3.33 of 4.00
+ACHIEVEMENTS
+Game Dev Bandung, Bandung​ ​ Aug 2026
+Juara Umum Lomba Jawara Sound Design
+LEADERSHIP ACTIVITIES
+Gemo Game, Bandung​ Dec 2025 – Present
+Leader​ ​ ​ ​ ​
+ •​ Mentored and developed a team of 5 associates and 20+ juniors, resulting in a 25% improvement in
+ game dev motivation.
+ •​ Oversees a game jam of 7 teams across the event.
+ •​ Successfully implemented a new game dev curriculum, including Basic Game Design, Game Artist,
+ Programmer, and Audio/Narrative Design
+ •​ Winning a Game Dev competition.
+CERTIFICATIONS
+Game Dev Bandung​ Aug 2026
+Juara Umum Lomba Jawara Sound Design
+Global Game Jam​ Jan 2026
+Participant​
+LANGUAGES AND SKILLS
+• Bahasa Indonesia (Native), English (Professional Working Proficiency), Japanese (Elementary Proficiency).
+• ChatGPT, Ms. Access, Ms. Power BI, Ms. PowerPoint, Ms. Teams, Adobe Photoshop, Adobe Premiere Pro.
+• Basic Game Dev (Unity, Godot), Intermediate Audio Designer (Audacity, Bandlab).
+• Passionate in: Game Developer, Audio Designer, Music, Art, History"
+RCV004,178,"[NAME] Bandung, Indonesia | [EMAIL]
+ Phone: [PHONE] | GitHub: [URL]
+PROFESSIONAL SUMMARY
+Informatics Engineering student at UIN Sunan Gunung Djati Bandung with an interest in Web Development. Familiar with HTML, CSS,
+Java, and Python, with academic project experience building web applications and an augmented-reality solar system project. Seeking an IT
+internship to develop practical skills and contribute to software development projects.
+EDUCATION
+UIN Sunan Gunung Djati Bandung\t2023 – 2027
+Bachelor’s Degree Candidate in Informatics Engineering
+GPA: 3.34 / 4.00
+PROJECTS
+Health Website
+ • Developed an academic web project focused on health-related information or tracking.
+Web-Based Notes Application
+ • Created a web application for writing and managing personal notes as a software development project.
+AR 3D Solar System
+ • Worked on an augmented-reality solar system project that presents a 3D solar system experience.
+ORGANIZATIONAL EXPERIENCE
+PSDE Member — CSS Community
+ • Participates as a member of the PSDE division in the CSS community.
+TECHNICAL SKILLS
+Programming & Web: HTML, CSS, Java, Python
+Languages: Indonesian (assumed native), English (good working proficiency)
+CERTIFICATIONS
+ • CCNA: Introduction to Networks
+ • Linux Essentials"
+RCV005,387,"[NAME] Bandung, Indonesia | [EMAIL]
+ [PHONE] | [URL]
+PROJECT EXPERIENCE
+Coordex — KKN Sisdamas 2026, Bandung Jul 2026 – Aug 2026
+Full Stack Web Developer
+ • Developed an end-to-end operational dashboard to centralize task coordination, financial approvals, and
+ timeline tracking for a 15-member community service team.
+ • Engineered a secure backend architecture leveraging NextAuth with bcrypt credentials, utilizing Prisma
+ ORM and a strict Role-Based Access Control (RBAC) matrix to protect sensitive division data.
+ • Integrated automated document generation (PDF/Excel) and Supabase Storage to streamline the
+ management of financial receipts, meeting minutes, and operational media.
+ • Tech Stack: Next.js, Prisma ORM, PostgreSQL, Supabase Storage, NextAuth.
+Smart-Collab (Task Management PWA), Bandung May 2026 – Jun 2026
+AI Integration Specialist / Full-Stack
+ • Spearheaded the AI orchestration for a collaborative Progressive Web App (PWA), integrating the Gemini
+ API to automatically break down complex projects and dynamically assign sub-tasks based on members'
+ radar-chart skill assessments and workloads.
+ • Configured secure database infrastructure using Supabase Row Level Security (RLS) and Realtime
+ features to synchronize Kanban boards instantly across workspace members.
+ • Implemented automated gamification logic utilizing PostgreSQL triggers and pg_cron jobs to dynamically
+ calculate contribution scores, reward timely completions, and penalize overdue tasks.
+ • Tech Stack: Next.js (PWA), Gemini AI API, Supabase (Realtime, RLS, pg_cron), React Query.
+Data Management Freelancer, Bandung Dec 2024 – Nov 2025
+Accounting & Administrative Support
+ • Managed and structured high-volume operational data across diverse business sectors (Corporate, F&B,
+ Retail) to support core accounting and financial reporting workflows.
+ • Processed raw transaction records into structured databases, ensuring strict data integrity and accuracy
+ for financial reconciliation.
+ • Collaborated directly with the Lead Accountant to streamline data entry processes, maintaining high
+ precision while meeting strict monthly reporting deadlines.
+EDUCATION
+Universitas Islam Negeri (UIN) Sunan Gunung Djati, Bandung Aug 2023 – Present
+Bachelor of Science, Informatics Engineering
+GPA 3.74 of 4.00
+LANGUAGES AND SKILLS
+ • Bahasa Indonesia (Native), English (Elementary Proficiency).
+ • AI & Developer Tooling: Claude AI (Claude Pro), Claude Code CLI, ChatGPT, GitHub CLI, Model Context
+ Protocol (MCP).
+ • Front End & Back End Technologies: Next.js (App Router), Laravel, Flutter, Tailwind CSS, Framer Motion,
+ PostgreSQL, Supabase, Vercel.
+ • Technical Expertise: Full Stack Web & Mobile Development, System Design (Modular Monolithic
+ Architecture), Database Architecture, Single-Tenant Application Design.
+ • Passionate in: Software Engineering, AI Agent Orchestration, B2B Software Services, UI/UX Engineering."
+RCV006,610,"[NAME] Bandung | [EMAIL]
+ [PHONE] | [URL]
+WORKING EXPERIENCE
+PC Fatayat NU, Sukabumi Sep 2026 – Present
+Backend Developer Intern
+ • Contributed to building the organization's website from the ground up, focusing on backend development
+ using Laravel and MySQL.
+ • Implemented login functionality and CRUD operations for member records, PAC (Sub-Branch) data, and
+ organizational activities.
+ • Developed Excel import and export functionality to streamline organizational data management and
+ reporting.
+ • Integrated application logic with the MySQL database to support data storage, retrieval, updates, and
+ deletion.
+ • Tested and debugged backend features to maintain data consistency and reliable application functionality.
+ • Technologies: PHP, Laravel, MySQL, Excel Import/Export
+SELECTED SOFTWARE PROJECTS
+Web Application Development — Personal and Academic Projects
+ • Developed web application projects using Laravel and database technologies.
+ • Worked on application features involving data management, CRUD operations, and database integration.
+ • Explored API integration, application architecture, and containerized development using Docker.
+ • Used Git and GitHub to manage source code and development iterations.
+Mobile Application Development — Academic and Personal Projects
+ • Worked on Android application development using Android Studio and Java/Kotlin.
+ • Designed application interfaces and worked on application logic and data management.
+ • Explored mobile application architecture, debugging, and user experience improvements.
+Blockchain Certificate Verification System
+ • Worked on a Laravel-based project concept for digital certificate verification.
+ • Explored SHA-256 hashing for data integrity and a private blockchain architecture.
+ • Worked with Docker and MySQL in the development environment.
+EDUCATION
+MAS Nurul Yaqin Sorong, Southwest Papua
+Senior High School — Science (IPA)
+UIN Sunan Gunung Djati Bandung
+Bachelor's Degree in Informatics Engineering
+Currently Enrolled
+GPA 3.42 of 4.00
+ACHIEVEMENTS
+PBSB Scholarship Awardee Aug 2023
+Program Beasiswa Santri Berprestasi (PBSB) | 2023
+Southwest Papua, Indonesia
+Second-Highest Academic Ranking
+Pondok Pesantren Nurul Yaqin | Academic Year 2020/2021
+Achieved the 2nd-highest academic ranking in Semester II.
+1st Place — Poster Design Competition Dec 2024
+Ma'had Al-Wafa, Cibiru Hilir, Indonesia
+LEADERSHIP ACTIVITIES
+CSSMoRA UIN Sunan Gunung Djati Bandung
+KOMINFO Member Jul 2025 – Jul 2026
+ • Contributed to organizational communication and information dissemination.
+ • Supported digital content creation, publication, and activity documentation.
+PMII
+ADPRO Member Sep 2025 – Present
+ • Contributed to organizational program planning and communication activities.
+ • Supported documentation, coordination, and administrative tasks.
+BSO RUANG GRAFIS
+GENERAL SECRETARY Dec 2025 – Present
+ • Contributed to organizational program planning and communication activities.
+ • Supported coordination and administrative tasks.
+ • Contribute to design training
+CERTIFICATIONS
+TOEFL Academic LC UIN SGD Oct 2026
+Score 420
+CCNA: Introduction to Networks — Certificate of Completion Jan 2025
+Cisco Networking Academy
+LANGUAGES AND SKILLS
+Languages
+ • Bahasa Indonesia — Native
+ • English — [Your actual proficiency level]
+Programming Languages
+ • PHP, Java, Kotlin, C#, Python, JavaScript, HTML, CSS
+Frameworks and Technologies
+ • Laravel, MySQL, SQLite, REST API, Docker
+ • Web and Android Application Development
+ • Database Management and CRUD Operations
+ • Excel Data Import and Export
+Development and Design Tools
+ • Visual Studio Code, Android Studio, Git, GitHub
+ • Figma, Tailwind CSS
+ • UI/UX Design and Prototyping
+AI Tools and AI-Assisted Productivity
+ • Effective use of AI tools to support software development, coding, debugging, and problem-solving.
+ • AI-assisted research, documentation, brainstorming, and technical learning.
+ • Ability to adapt AI tools to different tasks and evaluate generated outputs for accuracy and relevance.
+ • AI-assisted workflow improvement and development productivity.
+Technical Competencies
+ • Backend Development
+ • Web and Mobile Application Development
+ • Database Design and Management
+ • Application Testing and Debugging
+ • Problem-Solving and Logical Thinking
+ • User Interface Design
+Professional Interests
+ • Software Engineering
+ • Web and Mobile Application Development
+ • UI/UX Design
+ • Artificial Intelligence and Its Practical Applications
+ • Information Systems Development
+ • Emerging Technologies"
+RCV007,158,"[NAME] Bandung, Indonesia | [EMAIL]
+ Phone: [PHONE]
+PROFESSIONAL SUMMARY
+Informatics Engineering student at UIN Sunan Gunung Djati Bandung with an interest in Software Engineer. Familiar with HTML,
+CSS,javascript, Java, node.js, php and Python, with academic project experience building web applications Seeking an IT internship to
+develop practical skills and contribute to software development projects.
+EDUCATION
+UIN Sunan Gunung Djati Bandung\t2023 – 2027
+Bachelor’s Degree Candidate in Informatics Engineering
+GPA: 3.75 / 4.00
+PROJECTS
+ONLINE MEDICINE DELIVERY SYSTEM
+  DEVELOPMENT OF A WEB-BASED ONLINE MEDICINE DELIVERY SYSTEM
+Online cargo management system
+  DEVELOPMENT OF A WEB-BASED ONLINE CARGO MANAGEMENT SYSTEM
+Online Food management system
+  DEVELOPMENT OF A WEB-BASED ONLINE FOOD MANAGEMENT SYSTEM
+ORGANIZATIONAL EXPERIENCE
+  Somali Youth Community Volunteer
+  Asia Africa youth Community
+TECHNICAL SKILLS
+Programming & Web: HTML, CSS,javascript, Java, Python,node.js, php
+Languages: somalia and English ( native), indonesia (good working proficiency)
+CERTIFICATIONS
+  CCNA: Introduction to Networks
+  Youth Leadership Certificate
+  international conference certificate"
+RCV008,266,"[NAME] Junior Programmer | IT Support & Administration
+ [ADDRESS]
+ Phone: [PHONE] | Email: [EMAIL]
+PROFESSIONAL SUMMARY
+Junior programmer with an Informatics Engineering background and work experience in IT administration and IT
+support. Skilled in HTML, CSS, JavaScript, PHP, and SQL, with a foundation in UI/UX design and data processing
+using Microsoft Excel. Disciplined, quick to learn new technologies, and able to communicate and collaborate
+effectively in a team.
+TECHNICAL SKILLS
+Programming & Web Development: HTML, CSS, JavaScript, PHP, SQL, Front-End Development, Web
+Development
+Design & Productivity Tools: UI/UX Design, Microsoft Excel, Microsoft PowerPoint, Video Editing
+IT Support: IT Support, IT Administration, User Support
+Soft Skills: Teamwork, Problem Solving, Communication, Public Speaking, Negotiation, Discipline, Hard Work
+WORK EXPERIENCE
+IT Administrator | IPDN (Institut Pemerintahan Dalam Negeri) | 2023 – 2024
+ • Worked as an IT Administrator, supporting technology-based operational needs and system administration.
+IT Support Intern | PT Indomarco Primatama
+ • Assisted with handling users' information technology needs and issues.
+Marketing Communication | Auto 2000 Soekarno Hatta Bandung
+• Handled marketing communication and promotional activities.
+Car Driver | Grab Indonesia
+• Used a digital platform to receive and complete orders.
+• Handled customer concerns through clear communication and negotiation, building trust to earn good ratings
+ and repeat orders.
+EDUCATION
+UIN Sunan Gunung Djati | Informatics Engineering (Teknik Informatika)
+SMA Negeri Jatinangor Sumedang | Senior High School
+MTs As'sa'adah Sukasari Sumedang | Junior High School
+SD Negeri Cibeusi | Elementary School
+ORGANIZATIONAL EXPERIENCE
+Member | PMII Rayon Kota, UIN Sunan Gunung Djati
+Secretary | [ADDRESS]
+Chairperson | Karang Taruna (Village Youth Organization)
+LANGUAGES
+Indonesian (Native) | English (Basic)"
+RCV009,212,"[NAME] Bandung, Indonesia | [PHONE] | [EMAIL]
+PROFIL
+Mahasiswa Teknik Informatika yang memiliki minat di bidang teknologi informasi, kecerdasan
+buatan, dan pengembangan aplikasi. Memiliki semangat belajar, kemampuan berpikir analitis,
+serta kemauan untuk mengembangkan keterampilan dan memperoleh pengalaman baru. Mampu
+beradaptasi dan siap bekerja sama dalam tim.
+RIWAYAT PENDIDIKAN
+Multimedia |2019-2022
+SMK KH A Wahab Muhsin
+Teknik Informatika | 2022-2026
+Universitas Islam Negri Sunan Gunung Djati Bandung
+PENGALAMAN ORGANISASI
+KMP UIN Sunan Gunung Djati Bandung 2022 – 2025
+Ketua Bidang
+• Mengoordinasikan anggota bidang dalam menjalankan tugas dan program kerja organisasi.
+• Berpartisipasi dalam perencanaan dan pelaksanaan kegiatan organisasi.
+• Bertanggung jawab terhadap pelaksanaan tugas dan pencapaian target bidang.
+Anggota
+• Berkontribusi dalam pelaksanaan program kerja dan kegiatan organisasi.
+• Bekerja sama dengan pengurus lain untuk mendukung tujuan organisasi.
+KETERAMPILAN DAN BAHASA
+Hard Skills
+• Multimedia: Video Editing, Fotografi, Videografi, dan Pengolahan Konten Visual.
+• Video Editing: Adobe Premiere Pro.
+• Desain Grafis dan Pengolahan Gambar: Adobe Photoshop dan Canva.
+• Administrasi Dokumen: Microsoft Word.
+• Pemrograman: Pemahaman dasar sintaks pemrograman dan kemampuan mengikuti serta
+memodifikasi contoh kode.
+Soft Skills
+• Berpikir Kritis (Critical Thinking)
+• Pemecahan Masalah (Problem Solving)
+• Komunikasi (Communication)
+• Kerja Sama Tim (Teamwork)
+• Kepemimpinan (Leadership)
+• Kemauan Belajar (Willingness to Learn)
+Bahasa
+Bahasa Indonesia(Native), Bahasa Inggris (Pasif)"
+RCV010,144,"[NAME] Bandung, Indonesia | [EMAIL]
+ [PHONE] | UIN Sunan Gunung Djati Bandung
+PROFILE
+Mahasiswa S1 Teknik Informatika di Fakultas Sains dan Teknologi, UIN Sunan Gunung Djati Bandung. Memiliki minat untuk
+mengembangkan pengetahuan dan keterampilan di bidang informatika, serta bersemangat belajar, bekerja sama dalam tim,
+dan mengikuti kegiatan akademik maupun kepanitiaan.
+EDUCATION
+UIN Sunan Gunung Djati Bandung, Bandung 2025 – Present
+Bachelor’s Degree in Informatics Engineering | Faculty of Science and Technology
+Place and Date of Birth: Tasikmalaya, 25 March 2006
+ORGANIZATIONAL & COMMITTEE ACTIVITIES
+HMJ
+Organizational / committee participation
+MONITOR
+Organizational / committee participation
+IFC
+Organizational / committee participation
+INFEST
+Organizational / committee participation
+SWIFT
+Organizational / committee participation
+Note:
+ACADEMIC PROJECTS
+[Project Name]
+SKILLS
+Technical Skills: [List only programming languages and software you can use confidently.]
+Soft Skills: Teamwork, communication, time management, and problem-solving.
+CERTIFICATIONS & ACHIEVEMENTS
+Pbak,Monitor,Moderasi beragama
+ [NAME] | CURRICULUM VITAE"
+RCV011,122,"[NAME] Teknik Informatika | Bandung, Jawa Barat
+ [EMAIL] | [PHONE] | [HANDLE]
+PENGALAMAN ORGANISASI
+Himpunan Mahasiswa Teknik Informatika 2026 – 2027
+Bidang Kastrad
+Himpunan Mahasiswa Islam (HMI) Cabang Kabupaten Bandung, Bandung 2025 – Sekarang
+Anggota
+Paskibra MAN 2 Kota Bandung, Bandung 2023 – 2025
+Bidang Pampas
+PENGALAMAN LAIN
+Bonsai & Suiseki Bupati Cup Cianjur, Cianjur Lingkup Nasional
+IT Support
+PENDIDIKAN
+UIN Sunan Gunung Djati Bandung, Bandung 2025 – Sekarang
+S1 Teknik Informatika, Fakultas Sains dan Teknologi
+MAN 2 Kota Bandung, Bandung 2022 – 2025
+SMPN 46 Bandung, Bandung 2019 – 2022
+SDN 029 Cilengkrang 2017 – 2019
+Putradarma Islamic School 2013 – 2017
+KEAHLIAN DAN BAHASA
+Bahasa: Bahasa Indonesia (Native)
+Teknologi: Java (Algoritma & Struktur Data: Stack, Queue, Rekursif), Microsoft Excel, JFLAP"
+RCV012,446,"[NAME] LinkedIn | [PHONE] | [EMAIL] | GitHub
+SUMMARY
+Informatics Engineering undergraduate with hands-on experience building full-stack web and mobile applications. Experienced in
+developing RESTful APIs, dashboards, and production-ready systems using Laravel and Flutter. Proven ability to deploy live cross-
+platform applications (available on PlayStore). Comfortable working both independently and in team-based environments, with strong
+attention to system flow, debugging, and code quality.
+SKILLS
+• Programming Languages : Python | JavaScript | PHP | Dart | Kotlin | Java | SǪL.
+• Web Development : HTML5 | CSS3 | TailwindCSS | Laravel | RESTful API.
+• Mobile Development : Flutter (Dart) | Android (Kotlin) | REST API Integration.
+• Tools & Version Control : Git | GitHub | MySǪL | Docker | DBeaver | VS Code | Android Studio | Figma.
+ (August 2023 - Present)
+EDUCATION
+Universitas Islam Negeri Current GPA : 3.6 / 4.00
+Sunan Gunung Djati Bandung
+Bachelor of Informatics Engineering
+ PROJECT EXPERIENCES
+ IslamicNoteApp
+ (Available on PlayStore)
+ Mobile App & Front-End Developer | December 2025
+• Built and deployed a cross-platform educational mobile application to the Google Play Store using Flutter and Dart.
+• Integrated real-time RESTful APIs to accurately fetch and display dynamic prayer schedules for users.
+• Implemented an AI chatbot feature to enhance user interaction and provide automated contextual assistance.
+• Engineered a prioritized search and favorites system, significantly improving content accessibility and user navigation efficiency.
+ Tech: Flutter, Dart, REST API, AI Integration.
+ EcoComplaint
+ Full Stack Web Developer | (September 2025 - December 2025)
+• Collaborated in a 4-person team to develop a web-based environmental complaint platform from concept to deployment.
+• Designed and implemented User and Admin dashboards, ensuring clear data flow and seamless integration with backend services.
+• Performed Quality Assurance (QA) testing by tracing navigation flows, identifying routing issues, and fixing broken endpoints to ensure zero
+ 404 errors.
+ Tech: PHP, MySQL, JavaScript, HTML/CSS.
+ LaraStock
+ Full Stack Web Developer | (December 2025)
+• Built a complete Progressive Web App (PWA) for inventory management, handling both Front-End and Back-End development
+ independently.
+• Implemented secure authentication (Login/Logout) and created RESTful Web Services to manage product data efficiently.
+• Designed a responsive Admin Interface for full CRUD (Create, Read, Update, Delete) operations on inventory items.
+ Tech: PHP, Laravel, MySQL.
+ Student Loan Management System
+ Front-End Web Developer | (May 2025 - June 2025)
+• Engineered the Admin Dashboard interface to facilitate the monitoring and approval of student loan applications.
+• Developed the Verification and Distribution modules, enabling admins to validate student data and track fund disbursements accurately.
+• Implemented a Statistics Page for visual data analysis and a comprehensive History Log to audit all student application activities.
+ Tech: PHP, JavaScript, Vanilla CSS, MySQL."
+RCV013,525,"[NAME] Bandung, Indonesia | [URL]
+ [PHONE] | [URL] | [EMAIL]
+PROJECT EXPERIENCE
+Media Harbor — Multimedia Web Application 2024
+Frontend and multimedia algorithm implementation
+ • Developed the frontend of a browser-based multimedia application with React and Vite, organizing the
+ interface for working with image, audio, and video content directly in the browser.
+ • Contributed to multimedia compression and steganography features, and integrated interface components
+ with client-side processing so core workflows could run without a dedicated backend server.
+ • Tech Stack: React, Vite, browser-based multimedia processing.
+Fatayat NU Sukabumi — Organization Website 2026
+Frontend development
+ • Developed the pages using React, Vite, Tailwind CSS, and React Router, with a responsive layout
+ intended to work across different screen sizes.
+ • Implemented shared navigation and visual branding, presented organization/member statistics, and styled
+ the footer with a green gradient to maintain a consistent identity across pages.
+ • Web Application Development & Development Environment
+ • Set up a containerized development environment with Docker Compose, separating the Laravel backend,
+ Node.js/Vite frontend, and MySQL database into individual services for easier local development.
+ • Tech Stack: Laravel, Docker Compose, Node.js, Vite, MySQL.
+ • Configured local service communication and development ports, helping provide a repeatable
+ environment for running and testing the application.
+WebGIS Dusun Mekarsari 2026
+GIS and community mapping | QGIS, GeoPackage, QR Code
+ • Prepared a village map for the Dusun Mekarsari community-information project, covering administrative
+ boundaries, roads, rivers, land use, and public facilities using GIS data and QGIS/GeoPackage
+ workflows.
+ • Supported digital access to geographic information through QR-code-based sharing, making it easier for
+ residents or visitors to open the relevant map and community information.
+ • Tools: QGIS, GeoPackage, QR Code.
+CourseRegistration and QCare 2025
+Web application and Android development
+ • Worked across two academic development projects: a Laravel-based CourseRegistration web application
+ and QCare, an Android project configured with package [URL]. The available project details
+ confirm the technology context but not a specific feature ownership for each application.
+ • Technologies: Laravel for CourseRegistration; Android development tools for QCare.
+EDUCATION
+UIN Sunan Gunung Djati Bandung
+Bachelor's Degree in Informatics Engineering — In progress
+LEADERSHIP & COMMUNITY
+President of Islamic Boarding School | 2021–2023
+ • Led student activities and supported daily coordination and discipline within the pesantren community.
+KKN Desa Tamansari — Dusun Mekarsari
+Community service and digital mapping
+ • Head to village mapping and digital information materials supporting community access to local geographic
+ information.
+P3M MIMBAR — Masjid Jami Al-Hikmah
+Community education program
+ • Participated in education and community-service activities supporting children in the MDTA/TPQ learning
+ program.
+ACHIEVMENTS AND CERTIFICATIONS
+ • Oracle Academy – Certificate Data Base With SQL 2023
+ • Kampung Inggris – English Domestic Program Certificate 2024
+ • Cisco Networking Academy – Certificate CCNA, Certificate Complation, Fundational Linux 2024
+ • Dicoding – Certificate 2023
+ • DBS Foundations – Progresive Class 2025
+TECHNICAL SKILLS AND LANGUAGES
+• Bahasa Indonesia (Native), English (Elementary Proficiency).
+• Programming and web: PHP, Java, Kotlin, JavaScript, React, Laravel, Vite, Tailwind CSS, React Router.
+• Tools and platforms: Git, GitHub, Docker, Docker Compose, MySQL, Google Colab, QGIS.
+• Technical areas: Frontend development, API integration, Progressive Web Apps, machine learning
+ fundamentals, computer vision concepts, GIS, multimedia processing, and steganography."
+RCV014,211,"[NAME] Sukabumi | [EMAIL] | [PHONE]
+ [URL] | [URL]
+PROJECT EXPERIENCE
+Aula FST - Faculty Hall Booking and Availability Jun 2026
+Academic Project
+ • Project focused on helping Faculty of Science and Technology students check the status of the FST Hall and facilitate hall-
+ booking requests.
+EDUCATION
+Universitas Islam Negeri Sunan Gunung Djati Bandung 2025 - Present
+Undergraduate Program in Informatics Engineering
+GPA: 3.20
+MAN 1 Sukabumi 2025
+Mathematics and Natural Sciences (MIPA)
+SMP IT Yaspida Sukabumi 2022
+SDN 12 Cibadak 2019
+LEADERSHIP ACTIVITIES
+Himpunan Mahasiswa Jurusan Teknik Informatika (Himatif) 2026 - Present
+Member, Kajian Strategis dan Advokasi (Kastrad)
+ • Participate in study sessions and conduct research on issues relevant to campus and the wider community.
+ • Contribute to recurring issue-analysis content and discussion forums addressing issues both within and outside campus.
+Ikatan Keluarga Mahasiswa Yaspida (Ikmada) Bandung 2026 - Present
+Board Member, Development of Organizational Personnel (PAO)
+CAMPUS ACTIVITIES
+ITFair XIV Vol.2 2026
+field coordinator division
+Musga Ikmada 2026
+Event division
+Pelantikan Pengurus Ikmada 2026
+Event division
+Swift 2026
+Secretariat and Public Relations Division
+Monitor 2026
+Disciplinary committee division
+CERTIFICATIONS
+Masa Orientasi Mahasiswa (Monitor) 2025
+Moderasi Beragama (Religious Moderation) 2026
+Latihan Kepemimpinan Mahasiswa (LKM) 3 2026
+LANGUAGES AND SKILLS
+• Languages: Indonesian; English (Basic).
+• Programming: Java (Basic), C++ (Basic)."
+RCV015,156,"[NAME] Bandung | [EMAIL]
+ [PHONE]| [URL]
+WORKING EXPERIENCE
+PT. Laskar Teknologi Mulia (CyberLabs), Bandung Jul 2024 – Dec 2024
+Internship
+ • Developed a full-stack website using the Laravel framework, successfully completing the project within a
+ strict 3-month deadline.
+ • Built a mobile application using the Flutter framework as the secondary project, ensuring full delivery by
+ the end of the internship period.
+ • Managed end-to-end development lifecycles for both web and mobile platforms under restricted timelines.
+EDUCATION
+UIN Sunan Gunung Djat, Bandung Aug 2025 – Present
+Bachelor of Science (Ongoing), Informatics Engineering
+CERTIFICATIONS
+Educourse ID May 2023
+Coding Teens Beginner
+Educourse ID Nov 2023
+Coding Teens Intermediate
+LANGUAGES AND SKILLS
+• Bahasa Indonesia (Native), English (Professional Working Proficiency).
+• Ms. Word, Ms. Excel.
+• Proficiency in several programming languages (HTML, CSS, PHP)
+• Proficiency in several frameworks (Laravel, Tailwind, etc.)
+• Creating and managing databases for websites (MySQL)
+• Soft skills: responsible, collaborative, honest, willing to grow"
+RCV016,395,"[NAME] Bandung, Indonesia | [EMAIL]
+ [PHONE] | [URL] | [URL]
+PROJECT & WORKING EXPERIENCE
+Android POS Cashier Application (UMKM Paperless), Bandung Sep 2026 – Present
+Core Programmer (Android Developer)
+• Architected and developed the core offline-first native Android point-of-sale application using Kotlin
+ under MVVM architecture.
+• Designed and integrated Room DB local database schema for inventory, product stock, and offline
+ transaction records.
+• Built shopping cart, cash payment calculation, and credit management (kasbon) modules to automate
+ calculation accuracy.
+• Managed Git/GitHub team repository and resolved critical functional bugs during Black Box & Unit
+ Testing QA phases.
+E-Commerce Platform & Admin Dashboard, Bandung May 2026 – Present
+Full-Stack Developer
+• Architecting a full-stack e-commerce ecosystem separating customer storefront and admin
+ management dashboard using TypeScript, Next.js, and React.
+• Developing modern responsive UI components using Tailwind CSS and managing global client state
+ via Zustand.
+• Integrating secure online payment processing using Stripe API and building administrative interface
+ for real-time product, order, and inventory management.
+CampShare, Bandung Jun 2026 – Jul 2026
+Backend Developer
+ • Built a Java Spring Boot web platform for campus equipment buying, selling, and borrowing between
+ student cohorts.
+ • Applied SOLID design principles to implement the item request and transaction management
+ modules.
+ • Designed relational database schemas and optimized API endpoints for smooth data retrieval.
+EDUCATION
+Universitas Islam Negeri Sunan Gunung Djati, Bandung Aug 2024 – 2028 (Expected)
+Bachelor of Engineering, Informatics Engineering
+SMAN 1 CICALENGKA, Bandung Juli 2021 – 2024
+Natural Sciences (IPA)
+LEADERSHIP ACTIVITIES
+Ikatan Remaja Masjid / Rohis (IKMAL), Bandung 2022 - 2023
+President / Chairperson
+• Led organizational operations and supervised student committees in planning and executing religious
+ and social events.
+• Coordinated internal meetings, managed event timelines, and fostered leadership development
+ among active members.
+CERTIFICATIONS
+Oracle Academy Sep 2026
+Database Design & Programming with SQL
+Cisco Jul 2026
+Linux Essentials
+Dicoding Indonesia Nov 2025
+Belajar Dasar AI
+Hacktiv8 Indonesia Aug 2025
+Use Generative AI for Software Development
+LANGUAGES AND SKILLS
+• Languages: Bahasa Indonesia (Native), English (Intermediate Proficiency)
+• Programming Languages & Frameworks: Java, Spring Boot, JavaScript, TypeScript, React.js, Next.js,
+ HTML/CSS, Tailwind CSS, Kotlin (Jetpack Compose)
+• Databases & Developer Tools: MySQL, PostgreSQL, Docker, DBeaver, Git/GitHub, Jetpack Compose,
+ Room DB, Android Studio
+• Soft Skills & Methodologies: Full-Stack Web Development, System Architecture, Problem Solving,
+ Database Design (ORACLE Standards)
+• Interests: Software Engineering, Backend Architecture, Open Source Projects, Road Running"
+RCV017,494,"[NAME] Bandung, Indonesia | [EMAIL]
+ [PHONE] | [URL]
+EXPERIENCE
+Front End Developer & UI/UX Designer (Group Project) Dec 2025
+Mobile JuzAmmaPro Application
+ • Designed and developed the user interface (UI/UX) for the Mobile JuzAmmaPro application, creating
+ wireframes, user flows, and intuitive layouts using design tools.
+ • Implemented responsive front-end components to ensure a seamless and engaging user experience
+ across various mobile devices.
+ • Collaborated within a group project environment to integrate UI designs with backend logic, conducting
+ user testing and refining features based on feedback.
+Front End Developer (Group Project) Jul 2022 – Dec 2023
+Web-Based Activity Manager Application
+ • Developed and implemented user interfaces for a web-based activity manager application using Laravel
+ Blade templating engine.
+ • ranslated application requirements into structured, reusable Blade components to ensure clean layout and
+ maintainable front-end code.
+ • Collaborated with back-end team to integrate activity features such as task listing, status tracking, and
+ user interaction within the Laravel framework.
+EDUCATION
+Universitas Islam Negeri Sunan Gunung Djati, Bandung 2023 – Present
+Bachelor of Engineering, Informatics Engineering
+MA Madrasatul Qur’an, Jombang 2019 – 2022
+High School Diploma in Islamic Religious Studies
+ACHIEVEMENTS
+Best Student Class of 2017, Jakarta Aug 2020
+2nd Students with Highest GPA in Semester II - Year 2020/2021.
+Dean’s List FK UI, Jakarta Feb 2020
+3rd Students with Highest GPA in Semester I - Year 2019/2020.
+Dean’s List FK UI, Jakarta Feb 2019
+3rd-4th Students with Highest GPA in Semester I - Year 2018/2019.
+National Mathematical Sains Olympiad, Palembang 2016
+1st Place
+LEADERSHIP ACTIVITIES
+Sosial Masyarakat HIMATIF, Bandung Jan - Des 2026
+Secretary
+• Managed end-to-end administration and official correspondence for the Community Service department,
+including drafting proposals, formal letters, and accountability reports (LPJ).
+• Organized scheduling and internal communication channels to ensure seamless execution of community
+service and social outreach programs.
+Informatics Festival, Bandung Oct 2018
+Treasure of Logistics
+• Managed and allocated the logistics budget for the Informatics Festival, ensuring efficient spending across all
+procurement needs.
+• Tracked logistics expenses, receipts, and invoices to maintain accurate financial records and support the final
+event accountability report.
+The Volleyball Community HIMATIF, Bandung Jan - Des 2026
+Head Of Community
+• Led and managed the operations of The Volleyball Community HIMATIF, promoting student engagement and
+sportsmanship across the department.
+• Organized routine practice sessions, internal tournaments, and friendly matches, increasing active member
+participation and skill development.
+CERTIFICATIONS
+Workshop Soft Skill Oct 2026
+From Campus to Career : Building Confindence, Personal Branding, and Professional Skills
+Linux Essentials Jul 2025
+Linux operating system fundamentals, command line, and open-source concepts
+CCNA: Introduction to Networks Jan 2026
+Cisco Networking Academy – network fundamentals, IP addressing, and Ethernet/switching basics
+LANGUAGES AND SKILLS
+• Bahasa Indonesia (Native), English (Professional Working Proficiency), Deutsch (Elementary Proficiency).
+• Soft Skills: Coaching & Mentoring, Leadership, Communication, Discipline, Time Management.
+• Tools & Software: Ms. Office (Excel, Word, PowerPoint), Google Colab, VS Code, Git / GitHub, Android
+Studio, Figma, Linux.
+• Programming & Frameworks: Python, Java, C++, JavaScript, Laravel."
+RCV018,407,"[NAME] Bandung, Jawa Barat | [EMAIL]
+ [PHONE] | [URL]
+WORKING EXPERIENCE
+PT Icommits Karya Solusi, Bandung Jan 2026 – Feb 2026
+Software Development Intern
+ • Developed a responsive frontend redesign for a digital legal services platform using Vue.js, Vite, Tailwind
+ CSS, Pinia, and Vue Router.
+ • Implemented reusable UI components and component-based frontend architecture across multiple
+ pages.
+ • Built service detail pages with centralized service data management using Pinia and client-side routing.
+ • Implemented responsive layouts, UI interactions, and GSAP animations; conducted functional,
+ navigation, and responsive testing.
+ • Deployed the redesign candidate to GitHub Pages for demonstration and review.
+Cyrus Network, Bandung Jul 2024
+Quick Count Enumerator
+ • Collected and reported polling-station vote-count data accurately within strict reporting timelines.
+ • Collaborated under time pressure while maintaining data accuracy and attention to detail.
+Sinarwira Teknik, Karawang Jan – Mar 2022
+Production Finishing & Quality Control
+ • Performed product finishing and quality checks for hardboard products before packaging and shipping.
+EDUCATION
+UIN Sunan Gunung Djati, Bandung Aug 2023 – May 2027
+Bachelor of Informatics, Informatics Engineering
+GPA 3.68 of 4.00
+Honors: Cumlaude
+LEADERSHIP ACTIVITIES
+UIN Nihon Club (UNC), Bandung Nov 2024 - Oct 2025
+Vice Chairperson
+ • Coordinated community activities, internal communication, and member engagement alongside the
+ organization’s leadership team.
+ • Supported planning and execution of organizational programs and activities.
+UNC No Monogatari 2025, Bandung Jul 2025
+Treasurer
+ • Managed event financial administration, including budgeting, transaction records, and accountability
+ reporting.
+Gerbang Desa 5.0, Bandung Feb 2025
+Consumption Division
+ • Managed scheduled food and logistics distribution for 70 committee members across 8 sub-activities over
+ a 10-day program.
+Robotics Extracurricular, Karawang Jan 2023
+Founding Member
+ • Helped establish the school robotics extracurricular program and participated in a West Java provincial
+ mechatronics competition.
+CERTIFICATIONS
+TOEIC May 2023
+Score 875 / 999
+TOAFL Arabic May 2026
+Score 297
+TOEFA English Oct 2025
+Score 517
+ICT Training Nov 2025
+Microsoft Office Specialist - Excel
+LANGUAGES AND SKILLS
+• Bahasa Indonesia (Native), English (Professional Working Proficiency).
+• Ms. Excel (Microsoft Office Specialist - Excel).
+• ChatGPT, Ms. PowerPoint, Ms. Word, Ms. Teams, Canva, Notion.
+• Frontend: Vue.js 3, JavaScript, HTML5, CSS3, Tailwind CSS, Vue Router, Pinia, Vite, React (working
+ knowledge)
+• Programming & Backend Fundamentals: Python, Java, C/C++, Laravel, Express.js
+• Data & Tools: SQL/SQLite, Git, GitHub, Trello, Figma
+• Other: Responsive UI development, reusable components, manual testing, Scrum project coordination
+• Passionate in: Web3 and Blockchain, Banking Investment, Artificial Intelegent, Japanese Art and Culture."
+RCV019,197,"[NAME] Bandung | [EMAIL]
+ [PHONE] | [URL]
+WORKING EXPERIENCE
+Dinas Komunikasi dan Informatika Jawa Barat, Bandung​ Jan – Jun 2026
+Data Analyst and UI/UX Designer Intern​ ​ ​ ​ ​
+ •​ Designed new user interfaces (UI) and interactive workflows from scratch in Figma for aa software
+ applications, focusing on clarity and ease of use.
+ •​ Headed the technical documentation team to map out end-to-end system architectures, workflow
+ diagrams, and official institutional reports.
+ •​ Analyzed organizational datasets and conducted practical research on integrating AI applications into
+ educational programs.
+ •​ Partnered with internal teams to translate complex government requirements into structured,
+ developer-ready specifications and documentation.
+EDUCATION
+UIN Sunan Gunung Djati Bandung, Bandung​ Jul 2023 – Present
+Bachelor of Computer Science
+GPA 3.91 of 4.00
+MAN Insan Cendekia Kendari, Kendari​ Jun 2020 – Jul 2023
+Senior High School, Science Major
+PROJECT & EVENT INVOLVEMENT
+Sistem Peminjaman Barang UKM/UKK, Bandung​ Dec 2025
+Final Project of Human Centered Interaction Subject
+Pagelaran Budaya Nusantara (PANDARA), Kendari​ Feb 2023
+Member of Class Cohort
+Pensi Akbar : WANNALAND, Kendari Jan 2023
+Member of Class Cohort
+LANGUAGES AND SKILLS
+• Bahasa Indonesia (Native), English (Professional Working Proficiency).
+• Figma, Adobe Illustrator, Canva, Affinity, Adobe Lightroom, CapCut."
+RCV020,375,"[NAME] [EMAIL]
+ [URL]
+ Bandung, West Java
+ A student at UIN Sunan Gunung Djati Bandung with six months of work experience at PT INTI as a
+ warehouse staff. Possesses an outstanding academic background, achieving the best academic
+ performance for three consecutive years at SMK Handayani Banjaran. Experienced in leadership as the
+ Chairman of the Youth Mosque Association (IRMA) from 2022-2023
+Educational Level
+SMK HANDAYANI BANJARAN Jun 2021 – Jun 2024
+• Achieved the best academic performance for three consecutive years
+• Actively involved in organizational and leadership activities.
+UIN Sunan Gunung Djati Bandung | Informatics Sept 2024 – Present
+• Current GPA/IPK: 3.22/4.00 (Semester 3)
+Work Experiences
+PT. INTI Jun 2023 – Jan 2024
+Warehouse Staff
+• Responsible for managing and distributing goods in the warehouse.
+• Conducted regular inventory checks and stock recording.
+• Collaborated with the team to ensure smooth warehouse operations.
+Organization & Volunteer Experiences
+Ikatan Remaja Masjid Sept 2022 – Jan 2024
+• President of Mosque Youth Organization
+• Lead the documentation and publication department, coordinate with team members to ensure timely and accurate
+ documentation
+• Manage the publication and design of events and activities
+• Ensure consistency and quality in all published materials
+Class Representative Council (Majelis Perwakilan Kelas) Sept 2022 – Jan 2024
+• Represented students in academic and administrative discussions.
+• Facilitated communication between students and school management.
+• Assisted in organizing school events and student activities.
+Skills
+ Soft Skill Hard Skill
+ • Teamwork and communication • Logistik Management
+ • Problem Solving • Administration and inventory recording
+ • Organization • C++
+ • Network device configuration
+ • Microsoft Office
+Projects
+Network Infrastructure Setup Project
+ • Designed and implemented a small-scale network infrastructure during studies at SMK Handayani Banjaran.
+ • Configured routers, switches, and network security settings.
+ • Conducted troubleshooting and maintenance for network stability.
+Organizational Event Management System
+ • Created a digital platform to organize events and activities for the Youth Mosque Association.
+ • Managed participant registrations and event schedules.
+ • Increased engagement and participation among members.
+Achievements
+• Top 3 Best Graduate –SMK Handayani Banjaran– 2024
+• Successfully Led the Youth Mosque Association (IRM) (2022-2023) – Increased youth participation
+ and organized multiple social and religious event
+• Best Business Pitching Award IBSC (International Business Seminar & Competition) UNJ 2025"
+RCV021,503,"[NAME] Bandung, Indonesia | [EMAIL] | [PHONE] | LinkedIn | Github
+ Third-year undergraduate student in Informatics Engineering at UIN
+ Sunan Gunung Djati Bandung with a strong interest in software and
+ web development. Experienced in individual and team-based
+ programming projects developed during three years of academic
+ coursework. Demonstrated solid logical thinking and
+ problem-solving skills, with the ability to adapt based on team
+ feedback. Motivated to contribute to collaborative software
+ development environments and grow as a software developer in the
+ technology industry.
+EDUCATION
+Undergraduate in Informatics Engineering, UIN Sunan Gunung Djati​ 2023 – Present
+●​ Current GPA: 3.58/4.00
+EXPERIENCES
+Full Stack Web Developer Trainee – [URL]​ Dec 2025 – Present
+●​ Developing full-stack web applications using modern technologies such as Laravel, React, and MySQL
+●​ Designing and implementing RESTful APIs for data communication between front-end and back-end
+ systems
+●​ Building responsive and user-friendly interfaces while ensuring performance and scalability
+●​ Working with databases including schema design, query optimization, and data integration
+●​ Collaborating in team-based projects using Git and GitHub for version control and code management
+●​ Completing hands-on projects that simulate real-world software development workflows
+Front End Developer & UI/UX Designer (Group Project)​ Dec 2025
+Mobile Perfume Store Application
+●​ Designed end-to-end UI/UX for a mobile-based perfume store application using Figma, including user
+ flow, wireframes, and high-fidelity interface design to ensure intuitive shopping experience
+●​ Developed responsive mobile application interfaces using front-end react native, translating design
+ mockups into functional user interfaces.
+●​ Collaborated with a team to integrate product catalog, product detail pages, and shopping flow, ensuring
+ visual consistency and usability across the application.
+Front End Developer (Group Project)​ Dec 2025
+Web-Based Activity Manager Application
+●​ Developed and implemented user interfaces for a web-based activity manager application using Laravel
+ Blade templating engine.
+●​ Translated application requirements into structured, reusable Blade components to ensure clean layout and
+ maintainable front-end code.
+●​ Collaborated with back-end team to integrate activity features such as task listing, status tracking, and
+ user interaction within the Laravel framework.
+UI/UX Designer (Group Project – HCI Study)​ Nov 2025 - Dec 2025
+Web Reading Assistant Extension (Prototype)
+●​ Designed a high-fidelity Figma prototype for a browser extension aimed at improving readability of web
+ articles by restructuring layout and minimizing visual distractions.
+●​ Conducted user-centered design process, including problem identification, interaction flow design, and
+ usability-focused layout adjustments for reading-intensive content.
+●​ Proposed distraction-reduction features such as simplified typography, focused reading mode, and content
+ hierarchy optimization based on Human-Computer Interaction principles.
+ORGANIZATIONAL EXPERIENCES
+​
+Head of The Basketball Community, SENIOR HIMATIF​ May 2025 – Dec 2025
+●​ Led and managed a departmental basketball community with ~10–20 active members, increasing regular
+ training participation to over 70%.
+●​ Coordinated with student association leadership and external parties to manage court bookings,
+ equipment, and schedules, eliminating scheduling conflicts during events.
+SKILLS
+Language: Indonesia (Native), English ( B2 Upper Intermediate)
+Tech: HTML, CSS, Javascript, React
+Tools: Git, Github
+COURSE/CERTIFICATIONS
+●​ CCNA: Introduction to Network, Cisco​ Jan 2026
+●​ Database Design Completion, Oracle​ Okt 2025
+●​ Linux Essentials, Cisco​ Jul 2025​"
+RCV022,486,"[NAME] Bandung, Indonesia | [EMAIL]
+ [PHONE] | [URL]
+PROJECTS & WORK EXPERIENCE
+Roomah: Boarding House Management Web App, Bandung Sep 2026 – Present
+Backend Developer
+ • Designed relational database schemas using Prisma ORM with Supabase/PostgreSQL to handle
+ automated billing and tenant management workflows.
+ • Collaborated via Git/GitHub (Group project) engineering team, establishing codebase standards and
+ modular architecture.
+Self-Hosted Infrastructure, Bandung Jul 2026 – Present
+System Administrator
+ • Managed an independent Linux-based home server running isolated services via Docker Engine,
+ secured through Cloudflare Tunnels.
+ • Engineered automated CI/CD deployment pipelines using GitHub Actions for personal web platform
+ ([URL]) built with Astro.
+CampShare, Bandung Jun – Jul 2026
+Backend Developer
+ • Built a Java Spring Boot web platform for campus equipment buying, selling, and borrowing between
+ student cohorts.
+Toko Family, Sumedang Jun – Aug 2026
+Backend Developer
+ • Built a product catalog backend REST API service utilizing Spring Boot.
+ • Designed relational database schemas in PostgreSQL and integrated Cloudinary for scalable media asset
+ storage.
+Mikoo Animation, Bandung Aug – Oct 2024
+Animator (Project Partner)
+ • Created engaging educational content through high-quality 2D/3D animations.
+ • Handled end-to-end production stages including concept development, storyboarding, illustration, and
+ final animation render.
+F4khri: Editing and Animation Channel Jun 2019 – Present
+Director & Motion Designer
+ • Directed and edited video projects, including the university educational documentary 'Di Balik Ilusi Garis
+ Kemiskinan'.
+ • Integrated complex motion graphics and visual effects using Adobe After Effects, Alight Motion, and
+ Blender.
+EDUCATION
+Universitas Islam Negeri Sunan Gunung Djati, Bandung Aug 2024 – Present
+Bachelor of Engineering, Informatics Engineering
+GPA 3.70 of 4.00
+ACHIEVEMENTS
+2nd Place Winner (Videography) - KST PTKI II, Jambi Jun 2026
+Co-produced the award-winning documentary 'Ilusi Garis Kemiskinan'.
+2nd Place Winner (Videography) - INFEST 6.0, Bandung Dec 2025
+Co-produced the award-winning short movie 'Curiosity'.
+Best Business Pitching - UNJ Economics Expo (IBSC), Jakarta May 2025
+Demonstrated exceptional business strategy and pitching skills in an international-level competition.
+Semifinalist - Makarapreneur National Business Plan Competition, Jakarta May 2025
+1st Place Winner - Creative Content Competition 'Rahmatan Lil Alamin', Bandung Aug 2024
+LEADERSHIP & ORGANIZATION
+SAKTI Podcast, Bandung Feb 2026 – Present
+Video Production Staff
+ • Executed end-to-end video production workflows including multi-camera operation, live event switching,
+ and post-production editing.
+INFEST 6.0 (Informatics Festival), Bandung Dec 2025
+Publication, Documentation & Decoration (PDD)
+• Managed visual documentation and stage decoration for the university-wide informatics festival.
+AMV Indonesia Aug 2020 – Present
+Member
+CERTIFICATIONS
+Oracle Academy Oct 2026
+Database Programming with SQL & Database Design
+Cisco Networking Academy Jul 2026
+Linux Essentials
+UIN Sunan Gunung Djati: English Speaking Program May 2026
+Grade: A / Excellent
+LANGUAGES AND SKILLS
+ Bahasa Indonesia (Native), English (Professional Working Proficiency).
+ Design & Video: Davinci Resolve, Adobe After Effects, Premiere Pro, Photoshop, Blender, Unreal Engine,
+ Figma.
+ Programming & Frameworks: Java, JavaScript/TypeScript, Python, C++, C#, Spring Boot, Next.js, React,
+ Astro.
+ Databases & DevOps: PostgreSQL, MariaDB, Neo4j, Docker, Linux CLI, Git, GitHub Actions."
+RCV023,362,"[NAME] Cilegon City | [EMAIL]
+ [PHONE] | [URL]
+WORKING EXPERIENCE
+PT Kreasi Digital Nusantara, Bandung Mar 2025 – Present
+Mobile Developer
+ • Built and maintained a cross-platform e-commerce app with Flutter, serving 10,000+ monthly active users.
+ • Cut app cold-start time by 30% through lazy loading and state management refactoring with Riverpod.
+ • Integrated payment gateways (Midtrans, Xendit) and push notifications via Firebase Cloud Messaging.
+ • Collaborated with designers and backend engineers across 2-week Agile sprints.
+PT Sinergi Teknologi Mandiri, Cilegon Jan 2024 - Feb 2025
+Fullstack Developer
+ • Developed a point-of-sale and inventory web app with React, Next.js, and Node.js (Express), used by 15
+ small businesses.
+ • Designed RESTful APIs and PostgreSQL schemas, reducing average query response time by 40%.
+ • Implemented role-based authentication with JWT and automated deployments with Docker and GitHub
+ Actions.
+ • Built a React Native companion app so store owners could monitor sales on the go.
+CV Inovasi Kode Digital, Bandung Jun 2023 - Dec 2023
+Fullstack Developer
+ • Built a company profile and booking website with Laravel and MySQL, delivered on schedule for 4 clients.
+ • Developed a Flutter attendance app with GPS geofencing for 50+ employees.
+ • Wrote unit and integration tests with Jest, raising code coverage from 35% to 70%
+EDUCATION
+Universitas Islam Negeri Sunan Gunung Djati, Bandung 2021-2025
+Bachelor of Informatics
+GPA 3.60 of 4.00
+ACHIEVEMENTS
+Web Development Competition, Bandung 2024
+2nd Place
+Mobile App Hackathon Jawa Barat 2023
+3rd Place
+LEADERSHIP ACTIVITIES
+Organisasi Santri Pondok Modern, Serang 2019 - 2020
+Language Departement
+• Organized Arabic and English language programs for students, coordinating schedules and materials.
+Language Festival, Serang 2019
+Leader
+• Organized and watch all performers and members.
+CERTIFICATIONS
+Meta Front-End Developer Professional Certificate, Coursera 2024
+Google Associate Android Developer, Google 2024
+Flutter & Dart: The Complete Guide, Udemy 2023
+The Complete Node.js Developer, Udemy 2023
+LANGUAGES AND SKILLS
+• Bahasa Indonesia (Native), English (Professional Working Proficiency).
+• Mobile: Flutter, Dart, React Native, Kotlin, Android SDK, Firebase.
+• Frontend: React, Next.js, TypeScript, Tailwind CSS, HTML, CSS.
+• Backend: Node.js, Express, Laravel, REST API, PostgreSQL, MySQL.
+• Tools: Git, Docker, GitHub Actions, Postman, Figma, Jest.
+• Passionate in: Mobile Developer and Fullstack Developer"
+RCV024,522,"[NAME] Bandung, West Java | [EMAIL]
+ [PHONE] | [URL]
+WORKING EXPERIENCE
+Backend Engineering & Web Systems Projects, Bandung Dec 2025 – Present
+Backend & Software Developer (GitHub Portfolio)
+ • Designed software architecture blueprints and quality assurance (QA) testing frameworks for campus
+ collaboration platforms VolunteerHub and TemuSini.
+ • Built scalable backend services and RESTful CRUD APIs using Node.js for the nodejs-crud and
+ manajemen-buku (Book Management) systems, optimizing database query operations and request
+ validation.
+ • Engineered network operation and system tracking modules for the NOC-ID repository to support
+ centralized infrastructure monitoring.
+Android Mobile Application Development Projects, Bandung 2025 – Present
+Mobile Application Developer (GitHub Portfolio)
+ • Developed end-to-end Android applications including EbuddyApp and Droid-Cafe, implementing multi-
+ screen navigation, interactive UI layouts, and order processing workflows.
+ • Implemented persistent local data storage using Android SharedPreferences (SharedPreferenceApp) and
+ dynamic list rendering via RecyclerView (MyRecyclerViewDicoding) following Clean Architecture
+ principles.
+Machine Learning, Image Processing & Graphics Research, Bandung Mar 2026 – Jun 2026
+Machine Learning & Algorithm Researcher (GitHub Portfolio)
+ • Authored the comprehensive technical analysis report for studi-komparasi-kompresi, evaluating K-
+ Means Quantization, Singular Value Decomposition (SVD), and Run-Length Encoding (RLE)
+ compression algorithms on bitmap images.
+ • Developed K-Means clustering models to analyze spatial mobility patterns in kmeans-gps-trajectories and
+ customer segmentation in kmeans-mall-customer.
+ • Built predictive modeling and data visualization pipelines in Python across model_klasifikasi,
+ Regresi_Linier_Sederhana, and Eksplorasi-Visualisasi-Data-Sederhana.
+ • Implemented core computer graphics rendering algorithms in C++ including FloodFill-BoundaryFill,
+ Transformasi-Window-to-Viewport, and midpoint-circle-algo.
+EDUCATION
+UIN Sunan Gunung Djati, Bandung Aug 2023 – Present (Target: 2027)
+Bachelor of Engineering (B.Eng.), Informatics Engineering
+GPA 3.87 of 4.00
+Expertise Focus: Backend Development, Mobile Application Engineering, Machine Learning, and Computer
+Graphics.
+ACHIEVEMENTS
+Publication of the ""VolunteerHub"" Android Application on the Google Play Store, Bandung Jan 2026
+Successfully deployed and released the ""VolunteerHub"" volunteer collaboration mobile application to the Google
+Play Store, encompassing system architecture management, Quality Assurance (QA) testing, and adherence to
+production-grade release standards.
+LEADERSHIP ACTIVITIES
+KKN SISDAMAS (Community Service Program), UIN Sunan Gunung Djati, Cianjur Jul – Sep 2026
+Village Coordinator – Mayak Village, Cibeber
+• Led an interdisciplinary team in planning and executing community empowerment programs, publishing a
+village profile monograph, and conducting spatial mapping of the village.
+• Coordinated strategic communication with village officials and managed the daily work schedules of team
+members.
+CERTIFICATIONS
+Cisco Networking Academy Sep – Okt 2026
+IoT & Digital Transformation Modules (Securing Things, Automating Things, Data Insights, Programming
+Things, IoT Opportunities)
+Cisco Networking Academy Jan 2026
+CCNA: Introduction to Networks (Certificate & Verified Badge)
+Cisco Networking Academy Nov 2025
+Endpoint Security & Network Security Basics (Certificate & Verified Badge)
+Cisco Networking Academy Jul 2025
+Linux Essentials (Certificate & Verified Badge)
+LANGUAGES AND SKILLS
+• Languages: Indonesian (Native Speaker), English (Professional Work Skills).
+• Programming & Frameworks: JavaScript/Node.js, Python, Java/Kotlin (Android), Dart (Flutter), C++
+(OpenGL), SQL.
+• Tools & Libraries: Git & GitHub, Visual Studio Code, Android Studio, Scikit-Learn, Pandas, Matplotlib,
+Streamlit, NGINX, Laragon.
+• Technical Skills: RESTful API & CRUD Architecture, Android Mobile Development (RecyclerView,
+ SharedPreferences), Machine Learning (K-Means, Classification, Regression, SVD), Computer Graphics
+ Algorithms, Software Architecture & QA.
+• Passionate in: Backend Engineering, Mobile App Development, Data Science & Machine Learning, System
+Architecture."
+RCV025,684,"[NAME] Bandung, Indonesia | [EMAIL]
+ [PHONE] | [URL]
+SUMMARY
+Informatics Engineering fresh graduate with approximately one year of hands-on project experience in application
+development using Flutter and AI integration. Experienced in developing applications, working with backend
+systems and databases, and integrating AI capabilities to build functional and intelligent solutions.
+Passionate about software engineering, application development, and AI, with a focus on creating scalable,
+efficient, and user-centered applications. Eager to contribute to impactful projects while continuously growing as
+a Software Engineer and exploring innovative AI-driven solutions.
+EDUCATION
+Universitas Islam Negri Sunan Gunung Djati Bandung, Bandung Aug 2024 – May 2028
+Bachelor Degree in Informatics Engineering
+GPA 3.70 of 4.00
+Honors: Cumlaude
+EXPERIENCE
+Research Group on Agricultural and Plantation Waste Valorization (RG-APWV) Jan 2026 – Present
+Reserarcher & Web Develo
+ • Contribute to research-group activities focused on agricultural and plantation waste valorization, including
+ literature-based research and development of research concepts.
+ • Support the group’s web precence and website development as a web developer.
+ • Collaborate with group members to communicate research information and support the group’s digital
+ needs.
+Coding Camp Powered by DBS Foundation & Dicoding Feb 2026 – Jul 2026
+AI engineer Learning Path | Capstone Project: EmpathAI
+ • Completed the AI Engineer learning path and collaborated on EmpathAI, a web-based virtual assistant
+ designed to provide accessible, 24/7 initial mental-health support.
+ • Contributed to AI-focused project work, including chatbot system prompt and context design.
+ • Helped define strict guardrails so the chatbot limits responses to mental-health and wellness topics and
+ declines unrelated request.
+ • Worked in a project environment that include React, Express, FastAPI, TensorFlow, and Gemini API. A
+PROJECT
+EmpathAI
+AI-Powered Mental Health Virtual Assistant
+• Contributed to a web-based virtual assistant intended to provide accessible initial mental-health support at any
+ time.
+• Helped design chatbot context and safety guardrails to keep conversations within mental-health and wellness
+ scope.
+• Project stack included React, Express, FastAPI, TensorFlow, and Gemini API.
+EventRadar
+Backend Developer
+• Contributed to backend development for an application project.
+• React Native was used in the project environment; add the backend language, API, database, and specific
+ features you handled before submitting.
+PakaiLagi ID
+Backend Developer
+• Contributed to backend-related development for the PakaiLagi ID application using the Android Studio
+ development environment.
+• Add the actual backend language, database, API, and features you implemented before submitting.
+Clily — Insect Identification & Conservation Encyclopedia App
+Backend Developer & AI Engineer
+• Contribute to the development of an AI-assisted mobile application for insect identification and conservation
+ information.
+• Support backend development involving RESTful APIs and integration with Gemini API and [URL] API.
+• Contribute to the AI-powered insect identification workflow and the delivery of species information through the
+ application.
+• Prepare technical documentation and user guides while collaborating with team members on system
+ development.
+Taurus — Multiplatform Creative Writing Application
+Flutter Engineer
+• Develop a multiplatform creative writing application using Flutter and Dart, targeting Android, iOS, Windows,
+ and macOS from a single codebase.
+• Implement interactive social media simulators for WhatsApp, Instagram, and Twitter/X, enabling users to
+ create customizable chat, post, direct message, and notification scenes.
+• Build application features including project and character management, real-time scene previews, and
+ persistent data storage.
+• Integrate Supabase for authentication, cloud database, and file storage, alongside SQLite with Drift for local
+ data management.
+• Apply Riverpod for state management and Go Router for application navigation, with adaptive layouts for
+ mobile and desktop platforms.
+CERTIFICATIONS
+International English Language Testing System (IELTS Academic) 2026
+Overall Band Score: 7.0
+Test of Proficiency in Korean (TOPIK II) 2026
+Level 5
+Oracle Database Oct 2026
+Coursework completion certificate — replace with the exact title shown on the certificate
+Cisco Networking Academy Sept 2026
+Getting Ready with Sisco Packet Tracer
+Dicoding Indonesia Apr 2026
+Fundamental Deep Learning
+LANGUAGES AND SKILLS
+Languages: Bahasa Indonesia (Native), English (Professional Working), Korean (Professional Working).
+Technical Skills: Application Development; Backend Development Fundamentals; Database Management; AI
+Integration; Machine Learning Project Work; Flutter; React Native (project exposure); Android Studio; React,
+Express, FastAPI, TensorFlow, and Gemini API (project exposure).
+Professional Skills: Research and Literature Synthesis; Problem-Solving; Team Collaboration; Technical
+Documentation; Continuous Learning."
+RCV026,429,"[NAME] Bandung, West Java, Indonesia | [EMAIL]
+ [PHONE] | [URL]
+WORK EXPERIENCE
+Kementrian Pemuda dan Olhraga RI, Jakarta Aug 2024 – Nov 2024
+Internship
+ • Playing an active role in supporting administrative activities and youth programs. Assisting in the
+ implementation of national activities related to youth and reporting activities in an orderly and
+ professional manner.
+Wisata Roti Tabanan, Bali Jul 2023 – Dec 2023
+Baker
+ • Responsible for the bread production process, from ingredient preparation to packaging.
+ Maintain taste quality and cleanliness according to company standards.
+Waskita Printing, Karawang Jul 2018 – Dec 2018
+Design
+ • Create visual designs for printing needs such as brochures, banners, and business cards.
+ Collaborate with the production team for high-quality prints.
+EDUCATION
+Sunan Gunung Djati State Islamic University Bandung Sep 2020 -
+Faculty of Science and Technology | Informatics Engineering
+Student ID : [ID_NUMBER]
+LEADERSHIP ACTIVITIES
+Forum Kader Pemuda Bela Negara, National Aug 2024 - Now
+Assistant Deputy for Social, Advocacy, and Disaster
+ • Involved in social advocacy and disaster mitigation activities. Assisting programs that support
+ youth preparedness in defending the country
+Search and Rescue, UIN Bandung Nov 2022 –
+Commander
+ • Organize campus SAR teams for emergency response and humanitarian activities. Lead training,
+ simulation, and response to disaster events.
+Resimen Mahasiswa Mahawarman, Bandung
+Staff 1
+ • Assist the commander in analyzing the progress of prospective participants and organizing
+ Exercises, national defense activities. Maintain discipline and the spirit of nationalism of
+ members.
+ CERTIFICATIONS
+ Education of National Defense Youth Cadres 2024
+ National Level
+ Cybersecurity 2025
+ Jabar Digital Academy
+ Vertical Rescue Indonesia 2022
+ Level 1
+ Rock Climbing School 2021
+ Basic Level
+ Water Rescue 2021
+ Basic Level
+ Introduction of Aircraft Maintenance Machinery 2022
+ National Level
+ LANGUAGE AND SKILLS
+Soft Skill
+ • Communication: The ability to convey ideas or information clearly orally or in writing.
+ • Teamwork: The ability to adapt and cooperate with various people's characters.
+ • Time Management: The ability to scale priorities and complete tasks on time.
+ • Problem Solving: The ability to analyze difficult situations and find effective solutions.
+ • Leadership: The ability to direct, motivate, and coordinate team members.
+ • Adaptability: The ability to adapt quickly to changes in the work environment.
+Hard Skill
+ • Computer Operation: Proficiency in Microsoft Office (Word, Excel, PowerPoint) or Google Workspace.
+ • Foreign Language: Ability to speak English (with TOEFL/IELTS scores) or another foreign language.
+ • Data Analysis: Use of ExifTools, FTK Imager, Belkasoft, SQL, Python, R, Advanced Excel , or Google
+ Analytics.
+ • Graphic Design: Proficiency in Adobe Photoshop, Illustrator, InDesign, or Figma.
+ • Programming/Coding: Mastery of programming languages such as Java, C++, PHP, HTML/CSS."
+RCV027,585,"[NAME] Bandung, Indonesia | [EMAIL]
+ [PHONE] | [URL] | [URL]
+SUMMARY
+Final-year Informatics Engineering student at UIN Sunan Gunung Djati Bandung with hands-
+on experience in mobile development, UI/UX design, and backend architecture. Proven
+ability to build offline-first Android applications using Kotlin, design intuitive user interfaces in
+Figma, and orchestrate robust database systems using PostgreSQL and Neo4j. Bilingual
+professional (Mandarin and English) passionate about creating scalable, user-centric digital
+products and driving seamless cross-border collaboration.
+WORKING EXPERIENCE
+KOSANKU Property Management Platform, Bandung Oct 2026 – Present
+UI/UX Designer & Frontend Developer
+• Spearheaded the design of high-fidelity wireframes and interactive UI/UX mockups for a
+ web-based boarding house rental platform, streamlining room availability tracking and
+ online payments.
+• Conducted User Experience Questionnaire (UEQ) testing, utilizing Excel data analysis to
+ improve task success rates by 20%.
+• Researched and integrated human-computer interaction (HCI) methodologies to ensure
+ a seamless and accessible user journey.
+Sinergi Teknologi Digital, Bandung Jan 2026 – May 2026
+Mobile Developer Intern
+• Developed offline-first features for a local retail management application using Kotlin,
+ increasing data synchronization reliability in low-connectivity areas.
+• Collaborated with a 5-person agile team to resolve 20+ functional bugs during the QA
+ phase, improving overall application stability by 15%.
+• Assisted in designing database schemas with PostgreSQL and integrated RESTful APIs
+ to streamline backend-to-mobile communication.
+Remote Educational Institute, Shanghai (Remote) Sep 2026 – Present
+Content Strategy & Account Management
+• Managed remote content strategy, video editing, and copywriting initiatives, driving a
+ 25% increase in user engagement for international educational programs.
+• Tracked performance metrics and managed cross-border student accounts, reducing
+ onboarding time by 15% through operational workflow optimization.
+• Leveraged bilingual proficiency (Mandarin/English) to bridge communication between
+ stakeholders and optimize content localization.
+Habit Tracker & DroidCafe Applications, Bandung Jun 2026 – Oct 2026
+Mobile & Backend Developer
+• Architected a habit-tracking feature integrated with the Gemini API, utilizing PlantUML for
+ class diagrams and system modeling.
+• Developed Android applications with Kotlin and Android Studio, implementing complex
+ RecyclerViews and custom adapters, and published the DroidCafe repository to GitHub.
+• Orchestrated database management using Neo4j and CQL to map user habits,
+ processing relationships for 100+ simulated nodes.
+EDUCATION
+UIN Sunan Gunung Djati Bandung, Bandung Aug 2024 – Expected 2028
+Bachelor of Science, Informatics Engineering
+GPA 3.75 of 4.00
+ACHIEVEMENTS
+High School Logo Design Competition 2023
+1st Place
+High School Debate Competition 2022
+3rd Place
+Junior High Logo Design Competition 2020
+1st Place
+LEADERSHIP ACTIVITIES
+High School Dormitory Council Jul 2022 – Jun 2023
+Core Member
+• Coordinated daily dormitory activities and enforced community guidelines for 100+
+ resident students, fostering a disciplined and harmonious living environment.
+• Organized 5 major community events, managing logistics and schedule coordination to
+ ensure successful execution.
+Student Council, Language Division Jul 2020 – Jun 2023
+Division Member (High School & Junior High)
+• Facilitated weekly language exchange programs and vocabulary workshops, increasing
+ student participation by 40%.
+• Collaborated with a 5-member team to design and publish monthly bilingual newsletters
+ for the student body.
+CERTIFICATIONS
+Oracle Academy Oct 2026
+Database Design & Programming with SQL
+Cisco Networking Academy Sep 2026
+Exploring Networking with Cisco Packet Tracer
+Cisco Networking Academy Sep 2026
+Getting Started with Cisco Packet Tracer
+Linux Professional Institute (LPI) Jul 2026
+Linux Essentials
+LANGUAGES AND SKILLS
+• Languages: Bahasa Indonesia (Native), English (Professional Working Proficiency),
+ Mandarin (Intermediate Proficiency).
+• Programming Languages: Java, Kotlin, C++, Python, HTML/CSS, JavaScript.
+• Tools & Frameworks: Spring Boot, Android Studio, MySQL, PostgreSQL, Docker,
+ Git/GitHub, Figma.
+• Passionate in: Mobile Development, Backend Architecture, UI/UX Design."
+RCV028,295,"[NAME] Bandung, Indonesia | [EMAIL]
+ [PHONE] | [URL]
+WORKING EXPERIENCE
+Quality Assurance Institute (LPM), Bandung Sep 2026 – Nov 2026
+Software Developer Intern
+ • Designed and developed a software application to digitalize and streamline the Internal Quality Audit (Audit
+ Mutu Internal / AMI) process using Laravel.
+ • Translated audit workflow requirements into system features that simplify audit planning, data collection,
+ and reporting.
+ • Tested application features and APIs with Postman and managed source code with Git / GitHub to ensure
+ accurate, consistent audit data management.
+Martial Arts Training 2026 – Present
+Martial Arts Coach
+ • Lead structured martial arts training covering technique, conditioning, and sportsmanship.
+ • Adapt training programs to each student’s skill level, from beginners to advanced.
+ • Evaluate student progress and give constructive feedback to build technique and discipline.
+Martial Arts Training 2024 – 2026
+Assistant Coach
+ • Assisted the head coach in running sessions, demonstrating techniques, and correcting form.
+ • Guided beginners in fundamental techniques and maintained a safe, disciplined training environment.
+EDUCATION
+Universitas Islam Negeri Sunan Gunung Djati, Bandung 2023 – 2027 (Expected)
+Bachelor of Engineering, Informatics Engineering
+CERTIFICATIONS
+Linux Essentials Jul 2025
+Linux operating system fundamentals, command line, and open-source concepts
+CCNA: Introduction to Networks Jan 2026
+Cisco Networking Academy – network fundamentals, IP addressing, and Ethernet/switching basics
+LANGUAGES AND SKILLS
+• Languages: Bahasa Indonesia (Native), English (Professional Working Proficiency), Deutsch (Elementary
+ Proficiency).
+• Programming & Frameworks: Python, Java, C++, JavaScript, Laravel.
+• Tools & Software: Ms. Word, Ms. Excel, Ms. PowerPoint, VS Code, Git / GitHub, Postman, Figma, Linux
+ (Command Line).
+• Networking & IoT Tools: Wireshark, Cisco Packet Tracer, Arduino IDE.
+• Technical Skills: Basic Network & Computer Security, Digital Forensics, IoT, Automation, Network
+ Fundamentals, Software Development.
+• Soft Skills: Coaching & Mentoring, Leadership, Communication, Discipline, Time Management."
+RCV029,610,"[NAME] Bandung, West Java | [EMAIL]
+ [PHONE] | [URL]
+WORKING EXPERIENCE
+SMPN 2 Soreang, Soreang, Bandung ​ Oct 2026 – Present
+Project Manager & Full-Stack Developer (Kerja Praktik)​ ​ ​ ​ ​
+ •​ Lead a team of 4 developers to build a school management web application (attendance, school
+ information, and a counseling module) with a 1-month, weekly-sprint timeline..
+ •​ Designed the system flow and role-based access (admin and teacher), including camera-only photo
+ verification for teacher attendance and automated parent notifications via WhatsApp.
+ •​ Designed a versioned schedule-change mechanism that lets admins prepare and publish new schedules
+ without disrupting the active one.
+ •​ Set up the Git repository workflow and a Jenkins CI/CD pipeline using a shared library, and defined team
+ conventions (branching, code ownership, documentation) to keep contributions consistent.
+Madrasah As-Sajjaad, Bandung​ Jul 2025 – Present
+Administrative Staff & Internal Application Developer
+ •​ Handle school administration.
+ •​ Rebuilt the student donation (infak) tracking system as a Laravel 12 and Vue 3 single-page application,
+ replacing manual recording.
+ •​ Designed a mobile-first interface with role-based navigation for admins and teachers, plus a planned
+ WhatsApp reminder feature for guardians.
+ •​ Deployed the application to a Linux server and resolved production issues (PHP version conflicts, DNS
+ configuration, API base URL).
+Partner Computer, Bandung​ Jul 2025 – Aug 2025
+IT Support Intern (PKL)
+ •​ Diagnosed and repaired hardware issues on laptops, desktop PCs, and printers alongside senior
+ technicians.
+ •​ Performed operating system reinstallation and software installation and configuration for customers.
+ •​ Installed CCTV systems at client sites.
+ •​ Handled order pick-up and delivery for customers and supported marketing activities such as promotion.
+EDUCATION
+UIN Sunan Gunung Djati, Bandung​ Aug 2023 – Aug 2027
+Bachelor of Computer Science, Informatics Engineering (Distributed Computing
+track)
+GPA 3.82 of 4.00
+ACHIEVEMENTS
+S re/Start Program, Indonesia​ Jun - Aug 2026
+LEADERSHIP ACTIVITIES
+Community Service Program (KKN), Sukahaji, kec Cipeundey/Bandung Barat ​ Jul – Aug 2026
+Logistics Division Member & Web Developer
+• Managed logistics for community service programs.
+• Developing a web-based attendance application for a KKN (community service program) team to replace
+manual attendance recording, as well as creating a web-based application to track the group's cash flow..
+Komunitas Bajax (Informatics Cyber Community), UIN Sunan Gunung Djati Bandung Dec 2025 – Dec
+2026
+Treasurer
+• Managed community finances.
+Faculty of Science and Technology, UIN Sunan Gunung Djati Bandung, ​ Bandung
+2024 – 2025
+Logistics Committee Member and Head of Logistics
+• Served on logistics committees for multiple faculty-level events, as a member in 2024 and as Head of
+Logistics in 2025 for the new student orientation, an inter-department competition, and a community service
+program.
+CERTIFICATIONS
+Amazon Web Services​ Aug 2026
+AWS Certified Cloud Practitioner
+AWS re/Start ​ Aug 2026
+Cloud computing training: Linux, Python, networking, security, relational databases, AWS core services​
+UIN Sunan Gunung Djati Bandung​ Nov 2026
+ITOEFL ITP, Score 500
+UIN Sunan Gunung Djati Bandung​ Nov 2026
+TOAFL (Test of Arabic as a Foreign Language), Score 460
+LANGUAGES AND SKILLS
+• Languages: Bahasa Indonesia (Native), English (TOEFL 500), Arabic (TOAFL 460).
+• DevOps & CI/CD: Jenkins (multibranch pipelines, shared libraries), GitHub Actions, Docker (Dockerfile,
+Compose, image registry), Git, Linux server administration, VPS deployment..
+• Cloud: AWS (core services), cloud computing fundamentals, Tencent Cloud, Vercel..
+• Web Development: Laravel, Vue.js, Node.js, Next.js, REST API, MySQL, PostgreSQL, MongoDB.
+• Currently learning (hands-on projects in progress):
+ -​ Kubernetes (container orchestration, scaling, and automated deployment)
+ -​ Terraform (Infrastructure as Code for provisioning cloud resources)
+ -​ Microservices and Event-Driven Architecture (service decomposition, asynchronous messaging)
+ -​ Message brokers: RabbitMQ, Apache Kafka (event streaming)
+ -​ Redis (caching and performance optimization)
+ -​ Golang (backend services)
+• Passionate in: Cloud Infrastructure, DevOps Engineering, Distributed Systems, Self-Hosting."
+RCV030,938,"[NAME] PRODUCT MANAGER | DIGITAL PRODUCT STRATEGY | AI-DRIVEN INNOVATION
+ Bandung Metropolitan Area | [EMAIL]
+ [PHONE] | [URL]
+SYNTHETIC CAREER PROFILE: Companies, roles, dates, metrics, awards, and certification targets are illustrative and do not represent verified employment or
+ credentials.
+ WORKING EXPERIENCE
+Nexora Digital Technologies, Jakarta Jan 2025 – Present
+Senior Product Manager (Synthetic)
+ • Led the strategy and lifecycle of 3 digital products serving 250,000 monthly active users, increasing user retention
+ by 28% relative to baseline over 12 months through user experience optimization and data-driven engagement
+ strategies.
+ • Increased product conversion by 22% relative to baseline over 12 months through A/B testing, funnel analysis,
+ and user journey improvements.
+ • Coordinated a 12-member cross-functional team across engineering, design, data, and marketing, delivering 95%
+ of quarterly roadmap commitments on schedule.
+ • Prioritized more than 30 product initiatives based on business value, user needs, technical feasibility, and
+ estimated development costs.
+ • Reduced feature development cycle time by 25% through Agile process improvements, clearer product
+ requirements, and cross-functional coordination.
+ • Developed a KPI framework and product performance dashboards to monitor adoption, retention, conversion, and
+ progress against business objectives.
+Arunika Product Labs, Jakarta Jan 2023 – Dec 2024
+Product Manager (Synthetic)
+ • Managed the product roadmap from problem discovery through launch, releasing 8 major features with an
+ average adoption rate of 75% among target users within six months of release.
+ • Increased user retention by 18% relative to baseline through behavioral analysis, identification of usage barriers,
+ and onboarding optimization.
+ • Reduced feature rework by 30% by clarifying business requirements, user stories, acceptance criteria, and
+ coordination with engineering and design teams.
+ • Conducted research with 150 users through interviews, surveys, and feedback analysis to validate needs and
+ prioritize product development opportunities.
+ • Reduced product performance reporting time by 50% through automated Power BI dashboards and integrated key
+ performance indicators.
+ • Improved planned sprint task completion by 20% relative to baseline over two quarters through backlog
+ prioritization and cross-functional coordination.
+Cakrawala Digital Solutions, Bandung Jul 2024 – Dec 2025
+Associate Product Manager (Synthetic)
+ • Conducted market research and competitor analysis to identify 5 digital product opportunities within target user
+ segments.
+ • Collected and analyzed feedback from 100 prospective users to validate problems, define product requirements,
+ and prioritize the minimum viable product (MVP).
+ • Collaborated with a 5-person team across engineering, design, and business to deliver an MVP within 12 weeks.
+ • Prepared product requirement documents, user stories, acceptance criteria, and user flows to align business
+ needs with technical implementation.
+ • Established baseline measurement frameworks for activation, retention, and conversion rates to evaluate post-
+ launch product performance.
+ • Supported sprint planning, backlog refinement, and sprint reviews, helping the team complete 90% of planned
+ tasks within the designated sprint periods.
+ EDUCATION
+UIN Sunan Gunung Djati Bandung, Bandung 2023 – 2027
+Bachelor’s Degree in Informatics Engineering (synthetic profile; official degree title to be verified)
+GPA: 3.85/4.00 (Simulated)
+Relevant coursework: Software Engineering, Artificial Intelligence, Data Science, Human-Computer Interaction, Database Systems,
+and Systems Analysis and Design.
+ ACHIEVEMENTS
+Digital Product Innovation Competition 2030 (Simulated)
+Second Place — Developed a digital product strategy based on user research, problem validation, and market opportunity analysis.
+Technology Product Case Competition 2029 (Simulated)
+Finalist — Proposed a data-driven product solution to improve user experience and digital service effectiveness.
+Academic Project Excellence Award 2027 (Simulated)
+Recognized for designing an innovative digital product concept centered on user needs.
+ LEADERSHIP ACTIVITIES
+MAHAPEKA (Nature-Lovers Student Organization), UIN Sunan Gunung Djati Bandung 2024 – 2026 (Simulated)
+Head of Caving Division
+ • Led the planning and execution of caving division programs, including cave exploration, mapping, and scientific studies of karst
+ ecosystems, in alignment with organizational objectives.
+ • Coordinated technical training in Single Rope Technique (SRT), underground navigation, and cave rescue procedures to
+ strengthen operational readiness and team safety.
+ • Managed risk identification, field preparation, and safety procedures for expeditions in both vertical and horizontal cave
+ environments.
+ • Aligned task assignments, logistical requirements, activity schedules, and member coordination to support structured program
+ delivery.
+SADAYA — Digital Agent for Community Service and Research Planning 2026 (Academic Project)
+Product Concept Coordinator (Simulated Role)
+ • Developed the concept for an NLP-based agent designed to identify community challenges and connect them with relevant
+ university expertise.
+ • Mapped user needs, core workflows, and feature priorities to guide the design of the proposed digital solution.
+ • Aligned product objectives with stakeholder needs and potential data use in research planning and community engagement
+ initiatives.
+ CERTIFICATIONS
+Target certifications for the synthetic career profile; these credentials are not represented as already earned.
+ • Professional Scrum Product Owner I (PSPO I) — [URL].
+ • Google Data Analytics Professional Certificate — Google.
+ • Microsoft Certified: Power BI Data Analyst Associate (PL-300) — Microsoft.
+ • Certified Scrum Product Owner (CSPO) — Scrum Alliance.
+ LANGUAGES AND SKILLS
+Languages: Indonesian — Native; English — Professional proficiency (simulated target).
+Product Management: Product strategy and vision; roadmap development and feature prioritization; product discovery and problem
+validation; user research and competitor analysis; product lifecycle management; MVP planning; user stories and acceptance criteria;
+Agile/Scrum; backlog management; stakeholder and cross-functional management.
+Data and Business Analysis: Product analytics and KPI measurement; funnel, activation, retention, and conversion analysis; A/B
+testing; Microsoft Excel and Power BI; SQL and Python for data analysis; market analysis and product opportunity assessment.
+Technology and Design: Software development lifecycle (SDLC); AI and Natural Language Processing fundamentals; wireframing
+and prototyping in Figma; customer journey mapping and user flows; Jira, Trello, or equivalent project management tools.
+Professional Competencies: Strategic and analytical thinking; data-driven problem-solving; communication and negotiation;
+collaborative leadership; prioritization and decision-making; adaptability and continuous learning.
+Professional Interests: Digital product strategy, AI-powered products, SaaS, product analytics, user growth, and human-centered
+technology innovation."
+RCV031,344,"[NAME] [EMAIL] | [PHONE]
+ [URL]
+WORKING EXPERIENCE
+PT Media Pemersatu Indonesia Jul 2026 – Present
+Software Developer / IT Engineer
+• Developed and maintained web applications to support the company's business and operational needs.
+• Managed IT systems and performed troubleshooting to keep systems and services running reliably.
+• Conducted testing and deployment of websites to production environments.
+PT Mahakarya Duta Ekspresindo Jan 2026 – Jul 2026
+IT Support / Web Maintenance
+ • Monitored the performance of all company websites (50+ sites) to ensure availability and responsiveness.
+ • Performed SEO checks and basic website optimization to improve search visibility and load performance.
+ • Carried out maintenance and troubleshooting to keep websites stable and running optimally.
+Freelance 2024 – Present
+Web Developer
+• Built company profile, event, villa, trading, marketplace, and logistics websites for various clients.
+• Managed the full development lifecycle, from coding and testing through to deployment.
+KEY PROJECTS
+• [URL] – Company Profile Website
+• Songkranfestival.my – Event & Festival Website
+• [URL] – Villa & Hospitality Website
+• Sipus.online – Political Party Website
+• [URL] – Logistics Website
+• [URL] – Art Marketplace Platform
+EDUCATION
+UIN Sunan Gunung Djati 2020 – Present
+Bachelor of Science in Informatics Engineering (Teknik Informatika)
+• Current GPA: 2.43 of 4.00
+LEADERSHIP & ORGANIZATIONAL EXPERIENCE
+Executive Chair, Karang Taruna (Community Youth Organization) 2023 – 2025
+Core Board Member, Scouts (Pramuka) 2018 – 2019
+Vice Chairman, OSIS (Student Council) 2015 – 2016
+LANGUAGES & TECHNICAL SKILLS
+• Languages: Bahasa Indonesia (Native)
+• Programming Languages: PHP, JavaScript, TypeScript, C#
+• Frameworks & Tech: Laravel, React.js, Next.js, Node.js / Express.js, ASP.NET, Tailwind CSS, Bootstrap, Prisma
+ ORM, Android Studio
+• Databases & Tools: MySQL, PostgreSQL, MongoDB (Basic), REST API, Git, GitHub, Docker, Postman, Linux
+ (Basic), Figma
+• Core Competencies: Fullstack Web Development, Website Maintenance & Performance Monitoring, Basic SEO
+ Optimization, Software / API Testing, MVC Pattern, AI-assisted Development
+• Productivity & Design Tools: Canva, CapCut, Microsoft Word, Excel, PowerPoint, Google Sheets
+• Soft Skills: Problem Solving, Communication, Teamwork, Time Management, Adaptability, Fast Learning,
+ Attention to Detail, Critical Thinking, Responsibility, Creativity"
+RCV032,625,"[NAME] Jakarta Metropolitan Area |[EMAIL]
+ [PHONE] | [URL]
+WORKING EXPERIENCE
+Apple Developer Academy, Jakarta ​ Jan 2025
+Software & Mobile Engineering Intern​ ​ ​ ​ ​
+ •​ Co-developed an iOS application using Swift, SwiftUI, and Core ML, focusing on accessibility features for
+ visually impaired users.
+ •​ Architected client-side local database using SwiftData/CoreData, optimizing app launch time by 30% and
+ achieving 99.5% crash-free sessions.
+ •​ Collaborated in an Agile Scrum squad of 5 (Product Designers & Engineers), managing two-week sprint
+ cycles using Jira and GitHub Projects.
+ •​ Engineered custom UI components following Apple Human Interface Guidelines (HIG), resulting in a
+ 4.8/5 rating during developer showcase evaluations.
+[URL], Jakarta​ Jul 2022 – Dec 2023
+Software Engineering Intern
+ •​ Developed and tested RESTful APIs using Golang, PostgreSQL, and Redis, supporting
+ high-throughput search queries during high-traffic promo events.
+ •​ Refactored legacy code endpoints, reducing API response latency by 25% and improving unit test
+ coverage from 65% to 88% using Jest/GoMock.
+ •​ Participated in weekly code reviews & sprint planning, collaborating closely with senior engineers to
+ debug edge-case production issues.
+PT Pertamina, Jakarta​ Jan – Jun 2022
+Data & IT Systems Intern
+ •​ Engineered automated ETL pipelines using Python (Pandas/SQLAlchemy) and PostgreSQL to process
+ 50,000+ daily telemetry records from regional distribution points.
+ •​ Assisted in cloud infrastructure monitoring on AWS/GCP, helping optimize server resource allocation and
+ reducing idle cloud compute costs by 12%.
+EDUCATION
+UIN Sunan Gunung Djati Bandung, Bandung​ ​ 2025 - Present
+Bachelor of Science in Informatics Engineering
+Current GPA 3.55
+ACHIEVEMENTS
+National Algorithmic & Quantitative Trading Challenge, ​ ​ ​ ​ Jakarta sep 2026
+1st Place Winner (National Level)
+GEMASTIK (Pagelaran Mahasiswa Nasional Bidang TIK), ​ ​ ​ ​ ​ Jakarta Jul 2026
+National Finalist – Software Development Division
+Dean’s List UIN Sunan Gunung Djati, ​ ​ ​ ​ ​ ​ ​ Bandung Jul 2026
+Students with Highest GPA in Semester IV – Academic Year 2025/2026
+National UI/UX & Frontend Development Competition, ​ ​ ​ ​ Bandung jun 2025
+2nd Place Winner
+LEADERSHIP ACTIVITIES
+National Hackathon & Tech Summit (CompFest / GEMASTIK), Bandung​ Sep 2025
+Executive Chairman / Project Lead
+• Spearheaded Indonesia’s premier student hackathon & AI summit featuring 3,000+ developer participants,
+50+ tech mentors, and enterprise sponsorships from top tech unicorns (GoTo, Traveloka, Shopee).
+• Architected automated event tech infrastructure, leading the development of a cloud-based submission &
+live-scoring portal (React, Node.js, AWS) handling 500+ concurrent hackathon code submissions.
+Google Developer Student Clubs (GDSC) Annual Tech Summit, Bandung​ Oct 2026
+Head of Tech Infrastructure & Logistics
+• Successfully pioneered the event, a gathering night for new ABCD members.
+• Searched and provided all logistic items for the event.
+• Coordinated technical staging & live streaming setups, routing multi-cam high-definition streams to 10,000+
+virtual viewers via YouTube Dev Channel with zero downtime.
+CERTIFICATIONS
+Database Design ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ Oct 2026
+Oracle Academy
+Exploring Networking with Cisco Packet Tracer ​ ​ ​ ​ ​ ​ ​ Sep 2026
+Cisco Networking Academy
+Linux Essentials ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ Sep 2026
+Cisco Networking Academy
+Introduction to Offensive Security with​ ​ ​ ​ ​ ​ ​ ​ ​ Jan 2026
+Artificial Intelligence
+Red Team Leader
+LANGUAGES AND SKILLS
+• Languages: Bahasa Indonesia (Native), English (Full Professional Proficiency / TOEFL iBT 105+).
+• Programming Languages: Python, Swift, Go, C++, TypeScript, SQL (PostgreSQL, Redis, MySQL).
+• Developer Tools & Platforms: Git/GitHub, Docker, Kubernetes, AWS / GCP, React.js, FastAPI, Apache
+ Kafka, PyTorch, Postman, Jira, Ms. Power BI.
+• Technical & Quantitative Expertise: Algorithmic & Quantitative Trading, Machine Learning (LSTM,
+ XGBoost), Portfolio Optimization (Markowitz Model), Microservices Architecture, CI/CD Automation, Financial
+ Modelling & Valuation.
+• Passions & Interests: Quantitative Finance, Distributed Systems Architecture, Cloud-Native Engineering,
+ High-Performance Mobile Applications."
+RCV033,532,"[NAME] Bandung, Jawa Barat | [EMAIL]
+ [PHONE] | [URL]
+WORKING EXPERIENCE
+Ikuzo Group, Bandung Aug 2026 – Present
+Captain Operational
+ • Oversee daily operations of console rental facilities (PlayStation & Nintendo), ensuring smooth workflow
+ and maintaining high service quality standards.
+ • Manage device inventories, equipment maintenance schedules, and facility readiness to maximize
+ customer satisfaction and asset longevit.
+ • Lead and coordinate floor staff, providing clear operational guidance and handling escalated customer
+ inquiries or technical issues efficiently.
+Ikuzo Group, Bandung Jan 2026 – Jul 2026
+Staff Operational
+ • Handled day-to-day customer service and cashier duties, ensuring accurate transaction processing and
+ a welcoming environment for visitors.
+ • Monitored rental equipment availability, assisted customers with console setups, and maintained neatness
+ and order across the gaming space.
+ • Implemented basic troubleshooting for gaming consoles and setup issues, reducing downtime and
+ improving the overall user experience.
+Communication & Information Technology Office (Diskominfo Jabar), Bandung Sep – Dec 2025
+Quality Assurance Intern
+ • Monitored user satisfaction surveys and evaluated service feedback for West Java Provincial
+ Government IT service.
+ • Executed software system testing and quality assurance procedures for a Web-Based Schedule
+ Management System project.
+EDUCATION
+UIN Sunan Gunung Djati, Bandung Aug 2022 – Present
+Bachelor of Science in Computer Science (Informatics Engineering - AI Focus)
+SMAN 1 Cikarang Timur, Kab. Bekasi Aug 2019 – May 2022
+High School Diploma in Natural Sciences (MIPA)
+ACHIEVEMENTS
+1st Winner of Best Commander, Cibubur Sep 2020
+Awarded 1st place for best squad commander in a regional marching competition (LKBB) among high school
+participants.
+1st Winner of LKBB Competition, Cibubur Sep 2020
+Led the core squad team to secure 1st overall winner in the regional marching competition.
+Top Project / Academic Honor in AI & NLP Implementation 2025 – 2026, Bandung Feb 2025
+Successfully researched and implemented advanced AI models for text analysis and generative media projects.
+LEADERSHIP ACTIVITIES
+Informatics Engineering Student Association (HMTI UIN SGD), Bandung Sep - Dec 2025
+Head of Social & Community Affairs Division
+• Lead and coordinated community service programs and social outreach initiatives for the informatics
+department.
+Informatics Festival 4.0, Bandung Nov 2023 - Apr 2024
+Person in Charge (PIC) - Cover Song Competition
+• Managed end-to-end technical execution, judge coordination, and stage operations for the music cover
+competition.
+Gerbang Desa 4.0 (Faculty of Science), Bandung Feb 2024
+Secretary of Logistics Division
+• Managed inventory logging, equipment procurement, and logistics distribution for rural development projects.
+Informatics Orientation Program (HMJ UIN SGD), Bandung Oct 2023 - Dec 2023
+Student Mentor
+• Guided incoming freshmen through academic transition, campus orientation, and study habits in Computer
+Science.
+CERTIFICATIONS
+Fullstack Web Developer & Programming Classes Completed CodePolitan | Issued 2024 Feb 2024
+Quality Assurance & Web Schedule Management System Design Diskominfo Jabar Dec 2025
+Generative AI & Natural Language Processing (NLP) Nov 2025
+LANGUAGES AND SKILLS
+• Languages: Indonesian (Native), English (Working Proficiency).
+• Programming & Frameworks: Python, PHP, Laravel, SQL, Git/GitHub.
+• AI & Data Science: Natural Language Processing (NLP), LLM Integration, BERTopic, LlamaIndex,
+Generative AI (VAE, DCGAN).
+ • Software & Tools: Google Colab, Laragon, VS Code, Ms. Office (Excel, Word, PowerPoint), Adobe
+ Photoshop, Adobe Premiere Pro.
+• Soft Skills: Leadership, Problem Solving, Teamwork, Public Speaking, Customer Service, Time
+Management."
+RCV034,453,"[NAME] Ciamis | [EMAIL] | [PHONE] | [URL]
+Profil Singkat
+Mahasiswa Teknik Informatika yang berorientasi pada hasil dengan rekam jejak terbukti dalam Software
+Engineering dan pengembangan aplikasi Mobile & Web. Didukung oleh kompetensi teknis yang kuat dalam
+Manajemen Database (Oracle) dan Infrastruktur Jaringan (Cisco). Siap memanfaatkan kemampuan analitis dan
+teknis untuk memberikan solusi perangkat lunak yang efisien dan berdampak.
+Pengalaman Kerja
+PT POS INDONESIA (PERSERO), Ciamis | Okt 2021 – Des 2021 Magang (Praktik Kerja
+Lapangan)
+ ●​ Menangani proses entri data paket logistik menggunakan sistem internal perusahaan, memastikan data
+ terinput dengan akurasi Tinggi.
+ ●​ Melakukan maintenance jaringan lokal (LAN) kantor secara berkala untuk menjaga stabilitas koneksi
+ operasional.
+ ●​ Memberikan dukungan teknis (troubleshooting) perangkat keras dan perangkat lunak kepada staf kantor.
+Backend Web Developer (Magang / Internship) CV MILIONARE AROMAS | 12 Jan - 12 Apr 2026
+ ●​ Mengembangkan dan memelihara arsitektur backend website e-commerce menggunakan framework
+ Laravel untuk mendukung operasional penjualan secara end-to-end.
+ ●​ Mengintegrasikan Payment Gateway untuk memproses transaksi pembayaran pelanggan secara
+ otomatis, aman, dan real-time.
+ ●​ Mengimplementasikan API logistik (KiriminAja) untuk mengotomatisasi kalkulasi ongkos kirim dinamis
+ (membandingkan berat aktual dan volumetrik) serta sistem pemanggilan kurir (Request Pickup & AWB
+ Creation).
+ ●​ Membangun sistem notifikasi pesan otomatis menggunakan API [URL] untuk mengirimkan invoice
+ dan pembaruan status pesanan langsung ke WhatsApp pelanggan.
+ ●​ Mengonfigurasi layanan SMTP Brevo untuk pengiriman email transaksional (verifikasi akun pengguna dan
+ reset password) yang dilengkapi dengan otentikasi domain (DKIM/SPF)
+Pendidikan
+SMK TARUNA BANGSA, Ciamis | 2020 – 2023 Teknik Komputer dan Jaringan (TKJ)
+UIN SUNAN GUNUNG DJATI, Bandung | 2023 – Sekarang S1 Teknik Informatika
+ ●​ Fokus: Software Engineering, Web & Mobile Development, AI Engineer.
+Penghargaan
+Lomba Karya Tulis MIPA Tingkat Nasional, Universitas Jambi | 2024 Juara Harapan 1
+ ●​ Tema: Kolaborasi Multidisiplin dalam MIPA untuk Mendukung Pembangunan Berkelanjutan (SDGs).
+ ●​ Berhasil mengembangkan solusi teknologi berupa website pengelolaan sampah yang terintegrasi dengan
+ model bisnis pengumpulan sampah.
+Sertifikasi & Pelatihan
+ ●​ Linux Essentials – Cisco Networking Academy
+ ●​ CCNA: Introduction to Networks – Cisco Networking Academy
+ ●​ Database Programming with SQL – Oracle Academy
+ ●​ Database Design – Oracle Academy
+Bahasa & keahlian
+ ●​ Bahasa Pemrograman: PHP, Java/Kotlin, Dart, JavaScript.
+ ●​ Framework & Tools: Laravel, Flutter, Android Studio, Git/GitHub, Visual Studio Code, Docker, Laragon,
+ Postman, Cisco Packet Tracer.
+ ●​ Database & OS: MySQL, Database Design.
+ ●​ Soft Skills: Problem Solving, Kerja Tim (Kolaborasi Multidisiplin), Adaptabilitas.
+ ●​ Bahasa: Bahasa Indonesia (Native), Bahasa Inggris (Pasif/Aktif).
+Projects
+ ●​ ""Rehat"" Android Application (Live on Play Store) | Flutter & Dart Aplikasi mobile produktivitas yang
+ berhasil dikembangkan dan dipublikasikan secara global.
+ ●​ Integrated Business & Education Web Systems | Laravel Framework Pengembangan berbagai sistem
+ manajemen web untuk operasional Cafe, Warnet, dan Platform Edukasi.
+ ●​ 2D Desktop Game Project | Java (OOP) pengembangan game desktop sederhana."
+RCV035,366,"[NAME] Bandung | [EMAIL]
+ [PHONE] | [URL]
+SUMMARY
+Final-year Informatics Engineering student at UIN Sunan Gunung Djati Bandung targeting
+roles in Software Engineering, AI/Machine Learning Development, and UI/UX Development.
+Experienced in machine learning modeling, web application development, containerization,
+and human-computer interaction design. Proven track record of bridging technical execution
+with functional, user-centered solutions through research and practical projects
+EDUCATION
+UIN Sunan Gunung Djati Bandung Aug 2023 - Present
+Informatics Engineering, final-year student
+SMKN 1 MAJALAYA May 2020 - May 2023
+Teknik Komputer dan Jaringan
+WORK EXPERIENCE
+Summer Time Idol, Bandung Aug 2025 - Apr 2026
+Marketing assistant Freelance
+ • Market & Audience Research, conducted target audience research and demographic analysis to
+ identify key market trends, consumer behavior, and brand positioning opportunities.
+ • Data-Driven Campaign Execution, Developed and executed digital promotional strategies based
+ on market insights to enhance brand awareness and audience engagement.
+ • Performance Analytics & Benchmarking, Tracked marketing campaign KPIs and analyzed
+ competitor strategies to deliver actionable data insights for ongoing optimization.
+Sugar X Spicy, Bandung Aug 2023 – Jan 2024
+Camper/Content Creator Freelance
+ • Visual Production & Camera Operation: Planned and executed high-quality video and photo
+ shoots using professional camera equipment and stabilizers to capture dynamic visual content for
+ various events and creative projects.
+ • Content Editing & Post-Production: Transformed raw footage into engaging short-form and
+ long-form videos (TikTok, Instagram Reels, YouTube) using video editing, audio synchronization,
+ and color grading techniques to boost viewer engagement.
+ • Trend Research & Creative Direction: Analyzed trending social media formats and collaborated
+ with clients to conceptualize storyboards and visual strategies tailored to target audiences.
+PROJECTS
+KantinKU | Web & Desktop (Figma, HTML/CSS, JavaScript). Canteen management system
+designed to digitalize conventional cafeteria operations with a user-friendly cashier interface, stock
+monitoring dashboard, and daily sales recap to reduce manual tracking errors.
+Obatin | Flutter. Medication reminder app for elderly users with large buttons and clear icons, plus a
+caregiver view to reduce missed doses. Available on Google Play.
+SKILLS
+Product: PRD writing, roadmap and prioritization, stakeholder management, user research, Jira,
+ClickUp, Google Workspace
+Data: SQL, Python, Looker Studio, Power BI, Google Apps Script, Microsoft Fabric, machine learning
+Technical: JavaScript/TypeScript, Dart/Flutter, Angular, PHP/Blade, Java, Microsoft Azure
+Languages: Indonesian (native), English (professional)"
+RCV036,468,"[NAME] Mahasiswa | Fullstack Developer
+ Bandung, Jawa Barat | [EMAIL] | [PHONE]
+ GitHub: [URL]
+ PROFESSIONAL SUMMARY
+Mahasiswa Teknik Informatika di UIN Sunan Gunung Djati Bandung dengan ketertarikan dan pengalaman dalam
+pengembangan perangkat lunak, khususnya sebagai Backend Developer dan pemanfaatan Framework serta AI Agent.
+Terbiasa bekerja dalam tim, memiliki kemampuan komunikasi yang baik, serta berpengalaman dalam pengembangan aplikasi
+menggunakan Flutter dan Laravel.
+ EDUCATION
+UIN Sunan Gunung Djati Bandung, Bandung 2023 – Sekarang
+S1 Teknik Informatika – Semester 6
+IPK: 3.69 / 4.00
+ KEY PROJECTS & EXPERIENCE
+VolunteerHub (Android App) 2024
+Backend & Mobile Developer | Google Play Store
+ • Mengembangkan sistem manajemen aktivitas relawan berbasis platform terintegrasi untuk menghubungkan organisasi dan
+ relawan.
+ • Membangun fungsionalitas backend untuk manajemen event organisasi (pembuatan, pembaruan, penghapusan data
+ kegiatan) serta sistem registrasi dan kontrol persetujuan partisipan (participant approval system dengan status pending,
+ approved, rejected).
+ • Menerapkan autentikasi berbasis akun serta pembatasan akses sistem berdasarkan peran (role-based access control
+ antara organisasi dan relawan).
+Gawean (To-Do List App) 2024
+Mobile & State Management Developer | Google Play Store
+ • Mengembangkan aplikasi pengelola tugas harian dan manajemen aktivitas yang efisien dengan dukungan penyimpanan
+ data lokal (local storage) yang cepat dan andal.
+ • Mengimplementasikan fitur daftar tugas dengan elemen gamifikasi ringan untuk meningkatkan motivasi dan produktivitas
+ pengguna.
+Software Development Project, Bandung Durasi: 6 Bulan
+Software Developer
+ • Mengembangkan aplikasi lintas platform menggunakan framework Flutter untuk antarmuka pengguna (frontend) dan
+ Laravel untuk sistem pengelolaan data (backend).
+ • Mengintegrasikan API dan database untuk memastikan sinkronisasi data berjalan lancar dan optimal.
+ ACHIEVEMENTS
+Innovillage (Kompetisi Inovasi Sosial & Teknologi Berdampak) 2025
+Top 180 Innovillage – Peserta / Inovator
+ • Terpilih sebagai Top 180 peserta dalam ajang Innovillage tingkat nasional dengan mengembangkan solusi teknologi yang
+ berdampak nyata bagi masyarakat.
+ • Berkolaborasi dalam tim lintas disiplin untuk merancang, membangun, dan mempresentasikan inovasi berbasis teknologi.
+ LEADERSHIP ACTIVITIES
+Panitia SGDRC (Sunan Gunung Djati Robotics Competition), Bandung 2025
+Panitia Teknis & Acara
+ • Berperan aktif dalam menyukseskan jalannya kompetisi robotika tingkat regional/nasional yang melibatkan peserta dari
+ berbagai institusi.
+ • Mengelola koordinasi teknis acara serta bekerja sama erat dengan berbagai divisi demi kelancaran kegiatan kompetisi.
+Tim Robotika UIN Sunan Gunung Djati, Bandung 2023 – Sekarang
+Anggota Tim Robotika
+ • Aktif mengikuti kegiatan riset, pelatihan intensif, dan perancangan sistem berbasis robotika bersama anggota tim lainnya.
+ CERTIFICATIONS
+Dicoding Indonesia 2024 – 2025
+Sertifikasi Kompetensi Pemrograman & AI
+ • Belajar Dasar Pemrograman JavaScript
+ • Belajar Dasar AI (Artificial Intelligence)
+ • Belajar Dasar Cloud dan Generative AI di AWS
+Cisco Networking Academy 2025 – 2026
+Sertifikasi Keamanan Siber & Sistem Operasi
+ • Endpoint Security
+ • Linux Essentials
+ LANGUAGES AND SKILLS
+ • Bahasa Pemrograman: JavaScript, PHP, Java
+ • Framework & Library: Laravel, Next.js, Node.js, Flutter, Maven
+ • Database & Cloud: MySQL, SQLite, Firebase, MongoDB
+ • Alat & Pendukung: AI Agent Integration, Git, GitHub
+ • Keterampilan Interpersonal: Komunikasi Tim, Problem Solving, Manajemen Proyek"
+RCV037,680,"[NAME] Bandung, West Java, Indonesia | [EMAIL]
+ [PHONE] | [URL]
+WORKING EXPERIENCE
+CV Diraksa Insani, Bandung Jan 2025 – Present
+Software Engineer
+ • Engineered and deployed an integrated agri-enterprise management system using Java (Spring Boot),
+ React, and TypeScript, digitizing end-to-end supply chain workflows across farming operations and
+ distribution.
+ • Architected a centralized inventory and harvest tracking database utilizing PostgreSQL and Docker,
+ reducing commodity stock discrepancy and record latency by 35%.
+ • Developed high-efficiency RESTful APIs to automate agricultural logistics scheduling and crop yield
+ reporting, slashing distribution turnaround time by 20%.
+ • Implemented real-time dashboard analytics that enabled farm managers and stakeholders to monitor daily
+ commodity pricing, distribution metrics, and supplier performance.
+DI-Finansia – Personal Finance Tracking Application, Bandung Jun – Oct 2026
+Fullstack Mobile Developer
+ • Built a personal finance management mobile application from scratch utilizing React Native, Expo
+ Router, and Tailwind CSS.
+ • Implemented automated expense categorization and interactive visual analytics, helping early-adopter
+ users reduce monthly discretionary spending by an average of 18%.
+ • Designed a secure local and cloud data persistence layer to ensure zero data loss and fast offline access.
+EventRadar – Campus Event Centralization Platform, Bandung Oct 2025 – Jun 2026
+Lead Mobile & Web Developer
+ • Architected and launched a cross-platform mobile and web application using React Native, Expo, and
+ JavaScript/TypeScript to centralize campus event information for UIN Sunan Gunung Djati students.
+ • Integrated Firebase Realtime Database to support real-time event notifications, live attendance tracking,
+ and seamless data synchronization for 2,000+ active student users.
+ • Designed an intuitive UI/UX workflow that increased student engagement in campus seminars and
+ workshops by 40% within the first semester of launch.
+EDUCATION
+UIN Sunan Gunung Djati, Bandung Aug 2024 – Present
+Bachelor of Science and Technology, Computer Science
+SMA Negeri 1 Pangalengan, Bandung Jul 2021 – Jul 2024
+High School Diploma in Natural Sciences (MIPA)
+ACHIEVEMENTS
+Telkom Indonesia Digital Innovation Hackathon, Jakarta Sep 2026
+1st Place Winner (National Level)
+GEMASTIK (Pagelaran Mahasiswa Nasional Bidang TIK), Jakarta Jul 2026
+National Finalist – Software Development Division.
+Dean’s List FK UI, Jakarta Jul 2025
+3rd-4th Students with Highest GPA in Semester III - Year 2025/2026.
+National Competitive Programming & Algorithm Olympiad, Bandung May 2025
+2nd Place Winner
+LEADERSHIP ACTIVITIES
+Google Developer Student Clubs (GDSC) Chapter, Bandung Oct 2025 - Jul 2026
+Core Team Member – Mobile & Cloud Development
+• Facilitated hands-on technical study jams on Android development (Kotlin), Spring Boot, and cloud
+ deployment.
+• Managed technical timelines, speaker coordination, and logistics for the annual Solution Challenge
+ showcase.
+MONITOR (Informatics Department Orientation) – HIMATIF, Bandung Aug – Oct 2025
+Evaluation & Process Assessment Officer (Divisi Rekam Proses)
+• Monitored and evaluated the daily discipline, participation, and behavioral performance of 150+ new
+ Informatics students throughout the department orientation period.
+• Formulated objective assessment rubrics and standardized grading criteria to assess participant eligibility for
+ orientation certification.
+• Synthesized qualitative field observations and quantitative attendance records into structured final evaluation
+ reports, ensuring fair and data-driven graduation decisions.
+• Collaborated closely with 30+ cross-divisional committee members to resolve behavioral grievances and
+ uphold organizational disciplinary standards
+CERTIFICATIONS
+IELTS Academic Dec 2026
+Band 7.5 / CEFR C1
+TOEFL iBT / ITP Oct 2026
+610 (ITP) / 102 (iBT)
+Cisco Networking Academy (NetAcad) Oct 2026
+Cisco Certified Network Associate (CCNA) – Switching, Routing, IPv4 Subnetting, OSI Layers & CLI
+Configuration
+Oracle Academy Sep 2026
+Database Design & Programming with SQL (ERD, Relational Normalization, CDM/PDM, Complex Queries)
+Microsoft Certified Nov 2026
+Microsoft Office Specialist: Microsoft Excel Expert (Advanced Formulas, PivotTables, VBA Macros & Data
+Analysis)
+LANGUAGES AND SKILLS
+• Languages: Bahasa Indonesia (Native), English (Working Proficiency).
+• Programming Languages: C, C++, Java, Python, JavaScript, TypeScript, Kotlin, PHP, SQL, HTML5, CSS3
+ (Tailwind CSS).
+• Frameworks & Libraries: Git/GitHub, Spring Boot, React.js, React Native, Expo, Node.js, Bootstrap.
+• Databases & Cloud: Oracle Database, PostgreSQL, MySQL, Firebase (Realtime Database & Firestore),
+ Docker.
+• Tools & Environments: Git, GitHub, VS Code, Android Studio, DBeaver, Cisco Packet Tracer, Microsoft
+ Excel (Advanced Modeling & Data Visualization), Linux/Ubuntu, JDK.
+• Passionate in: Fullstack Software Engineering, Mobile Application Development, Cloud & Microservices
+ Architecture, Network Engineering, and FinTech Solutions."
+RCV038,492,"[NAME] Bekasi, West Java, Indonesia | [EMAIL]
+ [PHONE] | [URL] | [URL]
+SUMMARY
+Highly motivated Informatics Engineering undergraduate with hands-on professional and volunteer
+experience in software engineering and web development. Proven expertise in back-end design, database
+management, API development, time management, teamwork, and technical problem-solving.
+WORKING EXPERIENCE
+Apergu Solutions, Jakarta West (Remote) Jan 2026 – Mar 2026
+Back End Developer Intern
+• Designed and implemented RESTful API endpoints using Node.js and PostgreSQL for user management,
+ authentication, and role-based access control (RBAC) on the Superadmin module.
+• Integrated the Superadmin module with enterprise ERP and CRM systems to ensure seamless internal
+ data synchronization.
+• Performed continuous code refactoring and debugging to enhance system security and performance.
+• Collaborated closely with cross-functional front-end and Quality Assurance (QA) teams to conduct end-
+ to-end functional testing through deployment.
+EDUCATION
+UIN Sunan Gunung Djati Bandung, Bandung, West Java 2023 – 2027 (Expected)
+Bachelor of Science in Informatics Engineering, Current GPA : 3,85
+• Relevant Coursework: Object-Oriented Programming, Data Structures & Algorithms, Software Engineering,
+ Database Systems.
+• Actively exploring backend engineering, cloud platforms, and mobile application development during
+ university studies.
+PROJECTS & ORGANIZATIONAL EXPERIENCE
+Desa Cikanyere Community Service (KKN), Cianjur, West Java Jul 2026 – Aug 2026
+Web Developer & Student Volunteer
+• Collaborated with local government officials to validate demographic data and establish a digital village
+ ecosystem.
+• Developed the official digital information portal for Cikanyere Village (demographics, interactive
+ mapping, MSME potential, public services) using Node.js and Supabase.
+• Built an administrative content management dashboard, empowering local staff to manage portal
+ content independently without modifying source code.
+Technical & Independent Software Projects
+• Basic Elasticsearch Architecture (Docker): Authored technical documentation on distributed systems
+ architecture, deployed Elasticsearch cluster using Docker containers, and implemented RESTful CRUD
+ operations.
+• Android Mobile Applications (Droid-Cafe1 & MesenMakanan): Architected and developed native Android
+ mobile applications using Kotlin to deepen mobile application architecture and client-side logic.
+• SALIM-LMS & Obatin Web Platform: Contributed to the development of a Java-based Learning
+ Management System (SALIM-LMS) and constructed official landing page components (HTML/CSS) for the
+ Obatin mobile health platform.
+• Machine Learning Coursework : Python, scikit-learn. Supervised classification model (oranges vs
+ grapefruits) and K-Means clustering for Marvel VS DC rate score
+CERTIFICATIONS & TRAINING
+Oracle Academy Oct 2025
+Database Design & Database Programming with SQL
+Cisco Networking Academy Jul 2025 – Jan 2026
+CCNA: Intro to Networks, Linux Essentials, & Endpoint Security
+AWS & Dicoding Indonesia Aug 2025
+Cloud Computing & Generative AI Fundamentals on AWS
+Dicoding Indonesia Aug 2025 – Sep 2025
+SOLID Programming Principles & Project Management Fundamentals
+Dicoding Indonesia Sep 2026
+Starting Programming with Python
+LANGUAGES AND SKILLS
+• Languages: Indonesian (Native), English (Intermediate / Reading Proficiency and Conversational).
+• Backend & Database: Node.js, Express.js, Java, C++, PostgreSQL, Supabase, RESTful API.
+• Mobile & Frontend: Kotlin (Android Development), Flutter, HTML/CSS, JavaScript.
+• Tools & Infrastructure: Docker, Git/GitHub, Postman API, Vercel, Android Studio.
+• Areas of Interest: Backend Engineering, Cloud Infrastructure, Database Architecture, Software
+ Architecture."
+RCV039,1128,"[NAME] Bandung, Indonesia | [EMAIL] | [PHONE]
+ [URL] | [URL] | [URL]
+SUMMARY
+Final-year Informatics Engineering student targeting a Product Manager role, with hands-on experience across the product
+lifecycle, from PRDs and user research to launch. Led teams of up to 19 people, drove 192 participants and Rp 35 million+ in revenue
+for AIESEC Future Leaders Summer Peak 2025, and wrote PRDs for two mobile apps at Yayasan MAQDIS. Comfortable with Python,
+SQL, and full-stack development, so I can work closely with engineers and turn data into product decisions.
+EDUCATION
+UIN Sunan Gunung Djati Bandung​ Aug 2023 - Present
+Informatics Engineering, final-year student | Current GPA: 3.70/4.00
+MAN 1 Kota Bekasi​ May 2020 - May 2023
+Natural Sciences, final score 88.6
+EXPERIENCE
+Institut Pemerintahan Dalam Negeri (IPDN), Bandung​ Sep 2026 - Present
+Data Specialist Intern​
+ •​ Contributed across the stack to SIPK Praja, an AI-assisted information system for case handling and violation analysis of Praja,
+ built on retrieval over Permendagri regulations with human review as the final decision step.
+ •​ Mapped Permendagri regulations into a structured rule catalog to support consistent violation analysis.
+ •​ Compiled monthly recaps of Praja counseling services by violation type and cohort for institutional reporting.
+Timedoor Academy, Bandung​ Oct 2025 - Present
+Part-Time Coding Teacher​
+ •​ Facilitated interactive coding classes for small groups of 3-4 students across diverse age ranges (elementary to high school),
+ adapting teaching methods to different learning paces and cognitive levels.
+ •​ Guided 4 students through comprehensive technical tracks, including Python Game Development and Web Development, from
+ introductory concepts to final project graduation.
+ •​ Taught foundational programming logic and game mechanics using visual block-based platforms like Scratch for younger
+ learners, keeping complex concepts accessible and engaging.
+PT Mizan Publika, Bandung​ Oct 2025 - Dec 2025
+Project Management Intern​
+ •​ Managed engagement across four WhatsApp community channels, fostering reader engagement and maintaining active
+ community interactions.
+ •​ Planned and executed weekly Silent Reading sessions, book launches, and other brand activation events.
+ •​ Supported event operations, including ticketing management through GOERS and coordination of marketing design materials.
+ •​ Assisted in coordinating event-related technical and operational needs to ensure smooth execution.
+Yayasan MAQDIS, Bandung​ Jan 2025 - Mar 2025
+Project Management Intern​
+ •​ Created Product Requirement Documents (PRD) and established timelines for 2 mobile apps, Hamim English and Umrah Travel
+ App, ensuring timely project delivery.
+ •​ Led a team of 3 (UI Designer, Flutter Developer, Backend Express Developer), optimizing collaboration and efficiency.
+ •​ Implemented 5 tools to improve communication, reporting, and project tracking, while organizing 3 weekly meetings to ensure
+ consistent progress and alignment.
+SOKO Financial, Remote​ Aug 2024 - Nov 2024
+Team Leader of Product Development​
+ •​ Managed the full product lifecycle for financial education products (classes, webinars, website, and social media), resulting in
+ a 30% increase in user engagement.
+ •​ Conducted market research and user feedback analysis, leading to improved product features that met customer needs.
+ •​ Worked closely with design, engineering, and marketing teams to deliver products on schedule, reducing time to market by 15%.
+ORGANIZATIONAL AND LEADERSHIP EXPERIENCE
+AIESEC in Bandung, Bandung​ Oct 2023 - Jul 2025
+Local Head of Youth Product Development​ Feb 2025 - Jul 2025
+ •​ Managed risk, stakeholders, and delegate flow throughout the entire customer journey for partners and youth through 2
+ leadership and skill development bootcamps and 5 brand activation projects.
+ •​ Gained 192 participants for AIESEC Future Leaders Summer Peak 2025 with Rp 35 million+ in revenue.
+ •​ Led a team of 19 and evaluated team performance, ensuring alignment with goals and continuous improvement through S&D
+ analysis.
+Organizing Committee President, Green Leaders Incoming Global Volunteer​ Jun 2024 - Feb 2025
+ •​ Secured partnerships with two schools and collaborated with Indika Foundation, PwC, and Peace Generation Indonesia, raising
+ Rp 9 million+.
+ •​ Designed a framework for sustainable volunteer programs aligned with SDG 13 (Climate Action).
+ •​ Led a team of 17, overseeing performance, project hearings, audits, finances, and project milestones to ensure all project goals
+ were achieved.
+Organizing Committee President, iGREEN Local Project​ Feb 2024 - Aug 2024
+ •​ Led a 12-member team to execute environmental projects focused on waste management, improving team performance by
+ 20%.
+ •​ Built relationships with 5 key stakeholders, supporting SDG 12 (Responsible Consumption and Production).
+ •​ Generated over Rp 3 million in profit through effective sponsorships, ensuring the project's sustainability.
+ •​ Secured 64 sign-ups and recruited 31 active volunteers, expanding community engagement and project impact.
+Delegate, AIESEC Future Leaders Winter Peak 2023​ Oct 2023 - Jan 2024
+AIESEC in Indonesia, Hybrid​ Aug 2024 - Jan 2025
+National Supporting Team Project Specialist of Incoming Global Volunteer​
+ •​ Supervised 5 local AIESEC entities (UPNVY, UB, Surabaya, USU, UNAND), ensuring consistent performance and aligning them with
+ national goals.
+ •​ Conducted visits and empathy calls to understand local needs, developing a portfolio of 5 key Global Volunteer projects.
+ •​ Optimized project management tools, which increased operational efficiency by 20%, resulting in better project delivery and
+ satisfaction rates.
+LINGUA MAN 1 Kota Bekasi, Bekasi​ Nov 2021 - Nov 2022
+General Chairman​
+ •​ Developed a strategic plan comprising 40+ projects for the organization, aligning with long-term goals.
+ •​ Led a team of 100+ members, fostering collaboration across four language divisions to achieve unified objectives.
+ •​ Oversaw 7 general projects and evaluated 35+ projects, providing feedback and driving improvements through regular
+ assessments.
+PROJECTS
+SIPK Praja | React, Laravel, FastAPI, PostgreSQL + pgvector. Case-management system for IPDN with AI-assisted investigation
+features, supported by regulations structured into system rules. In development.
+HAMIM | Mobile and web, Yayasan Maqdis. Quran learning and memorization app with audio-video content, courses, private
+classes, events, donations, and a Qibla tool. Product management and app design. Available on Google Play.
+Maqdis Connect | Mobile, Yayasan Maqdis. Umrah companion app that connects Travel Maqdis pilgrims with their guides and
+manasik learning. Product management and app design. Available on Google Play.
+Obatin | Flutter. Medication reminder app for elderly users with large buttons and clear icons, plus a caregiver view to reduce
+missed doses. Available on Google Play.
+Cikanyere Ville | Node.js, Supabase. Village portal that brings local UMKM, news, agendas, and public statistics into one site with an
+admin dashboard. Live at [URL].
+Machine Learning Coursework | Python, scikit-learn. Supervised classification model (oranges vs grapefruits) and K-Means
+clustering of VCT 26 Valorant player stats.
+SKILLS
+Product: PRD writing, roadmap and prioritization, stakeholder management, user research, Jira, ClickUp, Google Workspace
+Data: SQL, Python, Looker Studio, Power BI, Google Apps Script, Microsoft Fabric, machine learning
+Technical: JavaScript/TypeScript, Dart/Flutter, Angular, PHP/Blade, Java, Microsoft Azure
+Languages: Indonesian (native), English (professional working, TOEFA 597/677)
+CERTIFICATIONS AND HONORS
+Certifications: TOEFA (Test of English for Academics) 597/677; English Speaking C1; Project & Product Management; Database
+Programming; Building Gen AI with Azure; CCNA: Introduction to Networks
+Honors: Jajak Pinilih Informatika 2024, Representative of Activating Leadership"
+RCV040,633,"[NAME] Bandung, West Java, Indonesia | [EMAIL] | [PHONE]
+ [URL] | [URL]
+WORKING EXPERIENCE
+PT Royale Essence Indonesia (Rumah Wangi ARA) Jan 2026 – Apr 2026
+Fullstack & Backend Software Engineering Intern Bandung, West Java
+ Authored Software Requirements Specification (SRS v1.0) and designed conceptual and logical Entity Relationship
+ Diagrams (ERD) for an enterprise e-commerce platform, covering catalog management, cart, wishlist, multi-stage
+ checkout, and RBAC admin panels across 4 roles.
+ Engineered modern responsive storefront and navigation systems using Laravel, Tailwind CSS, and Alpine.js,
+ implementing advanced UI components like Mega Menu (mega sidebar), mobile drawers, hover-intent animations,
+ and double-buffer crossfades.
+ Built core e-commerce transactional features including dynamic Flash Sale discount engines, multi-level category self-
+ relationships, optimized product cards with multi-image sliders, and client-side real-time cart and wishlist
+ synchronization.
+KEY PROJECTS
+HydroSense Microgreen – Smart Farming IoT & Privacy Compliance Oct 2026
+Lead IoT & Fullstack Developer | ESP32, Go/Node.js, PostgreSQL, MQTT/TLS, Svelte/React
+ Architected a 4-layer IoT system (Hardware, MQTTS Communication, Cloud Backend, User Web/Mobile App) for
+ automated urban agriculture tray monitoring.
+ Integrated real-time telemetry processing (TDS nutrition, water temperature, level) and rule-based relay actuation for
+ automated circulation.
+ Implemented Privacy by Design compliant with Indonesia PDP Law (UU No. 27/2022), enforcing TLS 1.3 MQTTS
+ encryption, spatial data anonymization, data minimization, and user data purge features.
+Fstorage – FST Inventory & Smart QR Facilities Management PWA Jul 2026
+Fullstack Engineer | Go (Gin, GORM), React 18, MySQL, Tailwind CSS, PWA, Smart Routing
+ Engineered a Progressive Web App for campus facility management utilizing Dual-Layer Security (API + Frontend) to
+ block unauthorized instant room booking.
+ Implemented Smart QR Routing to auto-evaluate scanned asset metadata and divert room QR scans to mandatory
+ reservation workflows.
+ Developed background Cron Jobs in Golang for anti-ghosting auto-cancellations (1x24h expiry) and integrated direct
+ WhatsApp messaging API for instant notification receipts.
+AR Chess Arena – 3D Markerless Augmented Reality Mobile App Jun 2026
+Mobile Developer | Flutter, WebXR, Google Scene Viewer, Dart
+ Co-developed an interactive 3D markerless augmented reality chess application allowing physical surface detection
+ and spatial board placement.
+ Integrated WebXR and Google Scene Viewer pipelines for real-time 3D model rendering and smooth local multiplayer
+ interaction.
+DocIntegrity – Web3 Digital Document Verification System May 2026
+Blockchain & Fullstack Developer | Solidity, Hardhat, Ethers.js, JavaScript, SHA-256
+ Developed a decentralized prototype for document authenticity verification using SHA-256 cryptographic hashing and
+ Solidity smart contracts on local Hardhat Ethereum network.
+ Engineered client-side hash extraction and smart contract event listeners to prevent document tampering without
+ exposing private content.
+EDUCATION
+UIN Sunan Gunung Djati Bandung, West Java Sep 2023 – Present (Expected 2027)
+Bachelor of Science in Informatics Engineering (Teknik Informatika), Semester 7
+Cumulative GPA: 3.80 of 4.00 | Student ID: [ID_NUMBER]
+LEADERSHIP & COMMUNITY SERVICE
+KKN Community Service Field Placement (Kelompok 40) Jul 2026 – Aug 2026
+Head of PDD (Publication, Decoration, & Documentation) & Co-Author Sukabumi, West Java
+ Led media branding, budget allocation (RAB), equipment logistics, and media publishing for a 40-day community
+ development field program in Kampung Nenggeng, Caringin.
+ Published a digital interactive web map using QGIS and deployed via Netlify to support village spatial infrastructure
+ visibility.
+ Pioneered organic waste management initiatives (biopore installations) and co-authored a community service
+ academic paper evaluating waste processing outcomes for journal publication.
+LANGUAGES & TECHNICAL SKILLS
+• Languages: Bahasa Indonesia (Native), English (Professional Working Proficiency)
+• Programming Languages: PHP, Go (Golang), Python, TypeScript, JavaScript, Kotlin, Dart, Solidity, SQL
+• Frameworks & Tech: Laravel, SvelteKit (Svelte 5), React.js, Node.js, Gin, Flutter, Alpine.js, Tailwind CSS, Hardhat,
+Ethers.js
+• Databases & Systems: MySQL, PostgreSQL, InfluxDB, REST APIs, MQTT, Git, GitHub, Docker, Laragon, QGIS,
+Linux, VS Code, Google Antigravity IDE
+• Core Competencies: Fullstack Web Development, Mobile Development, IoT Systems, Smart Contracts & Web3, Data
+Privacy (UU PDP), Database Architecture (ERD/SRS)"
+RCV041,479,"[NAME] Bandung, Indonesia | [EMAIL]
+ [PHONE] | [URL]
+WORKING EXPERIENCE
+[URL] – Campus Sustainable Item Sharing Platform, Bandung mar 2026 – Jun 2026
+Frontend Developer
+ • Engineered and launched a web platform designed specifically for university students to easily donate
+ and receive unused items, promoting sustainability on campus.
+ • Built a responsive, user-friendly frontend interface optimized for seamless navigation and item listing
+ across mobile and desktop devices.
+ • Streamlined user workflows to encourage active community participation and efficient item exchange
+ among students.
+EventRadar, Bandung oct 2025 – jun 2026
+Frontend Developer
+ • Architected and developed a campus event information platform to centralize event curation,
+ scheduling, and student engagement at UIN Sunan Gunung Djati.
+ • Designed and implemented an intuitive user interface with robust bookmarking capabilities to
+ streamline event discovery for university students.
+ • Structured and documented application workflows using comprehensive multi-level Data Flow
+ Diagrams (DFD) to ensure seamless system architecture and reliable data flow.
+EDUCATION
+UIN Sunan Gunung Djati Bandung, Bandung 2024 - Present
+Bachelor of Science in Informatics Engineering
+Current GPA 3.70
+ACHIEVEMENTS
+Telkom Indonesia Digital Innovation Hackathon, Jakarta sep 2026
+1st Place Winner (National Level)
+GEMASTIK (Pagelaran Mahasiswa Nasional Bidang TIK), Jakarta Jul 2026
+National Finalist – Software Development Division
+Dean’s List UIN Sunan Gunung Djati, Bandung Jul 2026
+Students with Highest GPA in Semester IV – Academic Year 2025/2026
+National UI/UX & Frontend Development Competition, Bandung jun 2025
+2nd Place Winner
+LEADERSHIP ACTIVITIES
+Google Developer Student Clubs (GDSC) / Informatics Tech Community, Bandung Feb 2025
+Frontend Lead & Mentor
+• Led a cohort of student developers in learning modern frontend frameworks (React, Tailwind CSS, TypeScript) and
+web development best practices.
+• Mentored junior students on open-source contributions, Git workflows, and building production-ready web
+ application portfolios.
+MONITOR (Informatics Department Orientation) – HIMATIF, Bandung Aug – Oct 2025
+Lead Organizer & Student Mentor
+• Led and coordinated a committee of 10+ members to organize and execute the official Informatics
+department orientation for 150+ new students.
+• Mentored and guided new students through academic transitions, fostering institutional values,
+discipline, and effective team dynamics.
+• Formulated objective evaluation criteria and standardized performance rubrics to assess participant
+progress and eligibility fairly
+• Synthesized observational data and attendance records into structured final reports to ensure
+transparent, data-driven decisions for orientation completion.
+CERTIFICATIONS
+Database Design Oct 2026
+Oracle Academy
+Exploring Networking with Cisco Packet Tracer Sep 2026
+Cisco Networking Academy
+Getting Started with Cisco Packet Tracer Sep 2026
+Cisco Networking Academy
+Linux Essentials Sep 2026
+Cisco Networking Academy
+LANGUAGES AND SKILLS
+• Languages: Bahasa Indonesia (Native), English (Professional Working Proficiency.
+• Frontend & Mobile: JavaScript, TypeScript, React.js, Next.js, HTML5, Tailwind CSS, Vue.js, React Native.
+• AI & Backend Integration: Python, RESTful API, OpenAI API, Node.js, PostgreSQL, Git/GitHub.
+• Tools & Platforms: VS Code, Figma, Postman, Docker, Vercel, Firebase.
+• Interests: AI User Interface (AI-UI), Design Systems, Micro-Frontend Architecture, Web Performance
+Optimization, OpenSource Contributing."
+RCV042,461,"[NAME] Bandung, West Java, Indonesia | [EMAIL]
+ [PHONE] | [URL]
+PROFESSIONAL SUMMARY
+ Informatics Engineering student focused on cybersecurity, secure system design, and backend development.
+ Holds Google Cybersecurity, Cisco Junior Cybersecurity Analyst, and Oracle SQL certifications, with hands-on
+ project experience in access-control systems, database engineering, and secure web application development
+ using Python, SQL, and Linux.
+PROJECTS
+ Informatics Student Attribute Detection System Jul 2026
+ Database Engineer
+ • Designed a normalized relational database (3NF) in MySQL, including ERD and table relationships, to
+ store student attributes and detection results.
+ • Wrote optimized SQL queries and indexes for attribute retrieval, reducing average query time by 30% on
+ test data.
+ • Applied parameterized queries and role-based access to protect stored data against SQL injection and
+ unauthorized access.
+ MoodStudy — Mood & Deadline Smart Assistant for Students Jun 2026
+ Backend & Frontend Developer
+ • Built a web application that combines mood tracking and deadline management using Python (Flask),
+ SQLite, HTML, CSS, and JavaScript.
+ • Developed REST API endpoints for mood logs, deadlines, and reminders, connecting the user interface
+ with application logic.
+ • Implemented secure user authentication with password hashing and session management.
+ IoT-Based Secure Door System Using Face Recognition, FSA, and CFG Dec 2025
+ System Designer
+ • Designed an IoT-based door access system that verifies identity using face recognition built with Python
+ and OpenCV.
+ • Modeled access states and transitions with Finite State Automata (FSA) and defined command structure
+ with Context-Free Grammar (CFG).
+ • Tested the recognition workflow on a small dataset, reaching about 90% accuracy under normal lighting
+ conditions.
+EDUCATION
+ UIN Sunan Gunung Djati, Bandung Aug 2024 – Present
+ Bachelor’s Degree in Informatics Engineering
+ GPA 3.48 of 4.00
+ Relevant Coursework: Computer Networks, Operating Systems, Database Systems, Formal Language and
+ Automata Theory
+LEADERSHIP ACTIVITIES
+ Hikers Community Feb 2026 – Present
+ Chairperson
+ • Lead a community of 100+ members and coordinate monthly hiking events, safety briefings, and logistics.
+ • Schedule coordination meetings and oversee committee performance and timelines.
+Kominfo, Madrasah Aliyah (MA) 2022 – 2023
+Chairperson
+• Led the school’s communications and information division, including school media and event documentation.
+• Coordinated a team of 10 members to deliver publications and documentation for school events.
+Sosmas, Islamic Boarding School (Pesantren)
+Social Community Division Member
+• Participated in social-community programs and supported the division’s service activities.
+• Assisted with event preparation and coordination among division members.
+CERTIFICATIONS
+Cisco Networking Academy Oct 2026
+Linux Essentials; Junior Cybersecurity Analyst
+Oracle Academy Sep 2026
+Database Design & Programming with SQL
+Coursera May 2026
+Google Cybersecurity Certificate
+LANGUAGES AND SKILLS
+• Bahasa Indonesia (Native), English (Intermediate).
+• Cybersecurity: Network Security Fundamentals, Vulnerability Assessment, Wireshark, Nmap, Kali Linux, Linux
+ (Bash).
+• Programming: Python, Java, Kotlin (basic), HTML/CSS, JavaScript.
+• Database: MySQL, SQL, Database Design (ERD, Normalization).
+• Tools: Git/GitHub, VS Code, Microsoft Office, Video Editing."
+RCV043,464,"[NAME] Bandung, Indonesia | [EMAIL] | [PHONE]
+ [URL] | [URL]
+SUMARRY
+Final-year Informatics Engineering student at UIN Sunan Gunung Djati Bandung with hands-on experience in full-
+stack web and mobile application development. Proven track record in leading collaborative software projects,
+designing system architectures, and executing UX research, including leading product usability evaluations with
+25+ respondents. Proficient in Next.js, React, Kotlin, and PostgreSQL, with strong skills in turning user needs and
+data into functional, well-structured software solutions.
+EDUCATION
+Universitas Islam Negeri Sunan Gunung Djati Bandung, Bandung 2024 – 2028 (Expected)
+Bachelor of Engineering, Informatic Engineering | G.Pa : 3.70 of 4.00
+SMAN 1 Cileunyi May 2021 – May 2024
+MIPA | Grade 88.8
+WORKING EXPERIENCE
+Frontend Web Developer | Personal & Academic Projects (Google) Feb 2025 – Present
+• Developed responsive web applications using React, Next.js, and TypeScript, focusing on clean UI architecture
+ and optimal performance.
+• Implemented modern styling solutions using Tailwind CSS and pixel-art thematic UI components to enhance
+ user engagement.
+• Integrated third-party RESTful APIs and managed application state efficiently for real-time data fetching without
+ user authentication friction.
+• Utilized Git/GitHub for version control, maintaining structured commit histories and modular codebase
+ standards.
+PROJECT
+Roomah – Boarding House Management Web App Sep 2026 – Present
+Full-Stack Lead Developer | Next.js, React, Tailwind CSS, Prisma ORM,
+PostgreSQL (Supabase)
+ • Spearheaded the development of a full-stack web application designed to streamline property
+ management, room allocation, and tenant tracking.
+ • Built responsive, dynamic user interfaces using React and Tailwind CSS, providing an intuitive dashboard
+ for property managers.
+ • Designed relational database schemas using Prisma ORM with Supabase/PostgreSQL to handle
+ automated billing and tenant management workflows.
+ • Collaborated via Git/GitHub (Group project) engineering team, establishing codebase standards and
+ modular architecture.
+Money Track – Personal Finance Tracker Web App 2025 – Present
+Solo Developer | React, Next.js, Tailwind CSS, TypeScript, Web Technologies
+ • Designed and built a modern, responsive personal finance tracking application to help users manage daily
+ expenses, income, and financial budgets.
+ • Developed an intuitive user interface using React, Next.js, and Tailwind CSS, providing visual insights into
+ transaction histories and spending categories.
+ • Implemented client-side state management and interactive data displays to deliver a seamless, real-time
+ financial tracking experience.
+ • Deployed and maintained the web application on Vercel, ensuring high availability, continuous integration,
+ and fast page load speeds.
+CERTIFICATIONS
+Linux Essentials July 2026
+Exploring Networking with Cisco Packet Tracer September 2026
+Getting Started with Cisco Packet Tracer September 2026
+Oracle Academy October 2026
+SKILLS
+• Frontend Languages: HTML5, CSS3, JavaScript (ES6+), TypeScript
+• Frameworks & Libraries: React.js, Next.js, Vue.js
+• Styling & UI Tools: Tailwind CSS and Bootstrap
+• Build Tools & Package Managers: Vite, Webpack, npm, yarn, pnpm
+• API Integration & State : RESTful APIs, GraphQL,
+• Testing & Tools: Git, GitHub, Figma (UI/UX)"

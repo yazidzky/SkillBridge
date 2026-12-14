@@ -1,0 +1,53 @@
+{
+  "top_ranked_cluster_counts": {
+    "Programmer": {
+      "keyword_overlap": 21,
+      "tfidf_xgboost": 9,
+      "sbert_cosine_chunked": 32,
+      "skillbridge_ew_trunc128": 25,
+      "skillbridge_ew_chunked": 38
+    },
+    "Data": {
+      "keyword_overlap": 1,
+      "tfidf_xgboost": 26,
+      "sbert_cosine_chunked": 7,
+      "skillbridge_ew_trunc128": 15,
+      "skillbridge_ew_chunked": 3
+    },
+    "Cyber Security": {
+      "keyword_overlap": 11,
+      "tfidf_xgboost": 4,
+      "sbert_cosine_chunked": 4,
+      "skillbridge_ew_trunc128": 3,
+      "skillbridge_ew_chunked": 2
+    },
+    "Finance": {
+      "keyword_overlap": 4,
+      "tfidf_xgboost": 1,
+      "sbert_cosine_chunked": 0,
+      "skillbridge_ew_trunc128": 0,
+      "skillbridge_ew_chunked": 0
+    },
+    "UI/UX": {
+      "keyword_overlap": 6,
+      "tfidf_xgboost": 3,
+      "sbert_cosine_chunked": 0,
+      "skillbridge_ew_trunc128": 0,
+      "skillbridge_ew_chunked": 0
+    }
+  },
+  "spearman_vs_skillbridge_ew_chunked": {
+    "keyword_overlap": 0.18,
+    "tfidf_cosine": 0.227,
+    "tfidf_xgboost": 0.444,
+    "sbert_cosine_trunc128": 0.177,
+    "skillbridge12_trunc128": 0.119,
+    "skillbridge_hybrid_trunc128": 0.123,
+    "skillbridge_ew_trunc128": 0.716,
+    "sbert_cosine_chunked": 0.347,
+    "skillbridge12_chunked": 0.402,
+    "skillbridge_hybrid_chunked": 0.183,
+    "skillbridge_ew_chunked": 1.0
+  },
+  "synthetic_tokens_mean": 29.406119027661358
+}

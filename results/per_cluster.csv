@@ -1,0 +1,25 @@
+cv_cluster,model,n,accuracy,f1
+Cyber Security,SkillBridge-EW (element-wise interaction + MLP),88,0.9431818181818182,0.9397590361445783
+Cyber Security,SkillBridge-Hybrid (12 features + element-wise + MLP),88,0.8522727272727273,0.8395061728395061
+Cyber Security,SkillBridge-12 (12 relational features + MLP),88,0.8295454545454546,0.845360824742268
+Cyber Security,SBERT cosine (no training),88,0.6477272727272727,0.5633802816901409
+Cyber Security,TF-IDF + XGBoost,88,0.8636363636363636,0.8461538461538461
+Cyber Security,Keyword overlap (ATS-style),88,0.5568181818181818,0.20408163265306123
+Data,SkillBridge-EW (element-wise interaction + MLP),128,0.953125,0.9545454545454546
+Data,SkillBridge-Hybrid (12 features + element-wise + MLP),128,0.71875,0.7534246575342466
+Data,SkillBridge-12 (12 relational features + MLP),128,0.5078125,0.5333333333333333
+Data,SBERT cosine (no training),128,0.609375,0.5454545454545454
+Data,TF-IDF + XGBoost,128,0.8046875,0.8251748251748252
+Data,Keyword overlap (ATS-style),128,0.5234375,0.1643835616438356
+Finance,SkillBridge-EW (element-wise interaction + MLP),104,0.9903846153846154,0.9904761904761905
+Finance,SkillBridge-Hybrid (12 features + element-wise + MLP),104,0.9423076923076923,0.9454545454545454
+Finance,SkillBridge-12 (12 relational features + MLP),104,0.7788461538461539,0.7927927927927928
+Finance,SBERT cosine (no training),104,0.7980769230769231,0.7920792079207921
+Finance,TF-IDF + XGBoost,104,0.9615384615384616,0.9629629629629629
+Finance,Keyword overlap (ATS-style),104,0.8269230769230769,0.8043478260869565
+Programmer,SkillBridge-EW (element-wise interaction + MLP),842,0.8800475059382423,0.8542568542568543
+Programmer,SkillBridge-Hybrid (12 features + element-wise + MLP),842,0.8076009501187649,0.7724719101123596
+Programmer,SkillBridge-12 (12 relational features + MLP),842,0.7149643705463183,0.653179190751445
+Programmer,SBERT cosine (no training),842,0.7007125890736342,0.6025236593059937
+Programmer,TF-IDF + XGBoost,842,0.7292161520190024,0.6968085106382979
+Programmer,Keyword overlap (ATS-style),842,0.6472684085510689,0.28776978417266186

@@ -1,0 +1,42 @@
+CVs per cluster:
+ cluster
+Programmer        1592
+Data               326
+Finance            252
+Cyber Security     216
+UI/UX               83
+Name: count, dtype: int64
+
+Jobs per cluster (deduplicated):
+ cluster
+Programmer        1480
+Finance            332
+Data                90
+Cyber Security      20
+Name: count, dtype: int64
+{'cv_tr': 1908, 'cv_va': 239, 'cv_te': 239, 'job_tr': 1537, 'job_va': 192, 'job_te': 193}
+embedded 2386 CVs + 1922 jobs in 0s
+12 features: best epoch 7 of 17
+hybrid: best epoch 2 of 12
+validation AUC: {'SkillBridge-12 (12 relational features + MLP)': 0.8096, 'SkillBridge-Hybrid (12 features + element-wise + MLP)': 0.8908, 'SkillBridge-EW (element-wise interaction + MLP)': 0.9585} -> selected: SkillBridge-EW (element-wise interaction + MLP)
+saved
+gap threshold (median cos CV-unit, cluster-restricted): 0.3671
+Annotations not found yet: fill annotation_sheet_TEMPLATE.csv (two annotators) to run this step.
+{
+  "match_threshold": 0.5043556690216064,
+  "gap_threshold": 0.3671,
+  "sbert": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "max_tokens": 128,
+  "clusters": [
+    "Programmer",
+    "Data",
+    "Cyber Security",
+    "Finance"
+  ],
+  "trained_on": "skillbridge_v2 protocol"
+}
+
+----STDERR----
+2026-12-13 21:57:00.571084: E external/local_xla/xla/stream_executor/cuda/cuda_platform.cc:51] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+WARNING:tensorflow:Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+Token indices sequence length is longer than the specified maximum sequence length for this model (527 > 512). Running this sequence through the model will result in indexing errors

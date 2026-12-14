@@ -1,0 +1,8 @@
+{
+  "pairs_test": 923,
+  "unique_jobs_train": 21,
+  "unique_jobs_test": 21,
+  "test_jobs_seen_in_train": 1.0,
+  "accuracy@0.5": 0.9815817984832069,
+  "roc_auc": 0.9968925102155668
+}

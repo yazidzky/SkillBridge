@@ -1,0 +1,11 @@
+# API (main.py). Versions are the ones the v2 model was trained and tested with.
+fastapi==0.168.0
+uvicorn==0.54.0
+tensorflow==2.20.0
+tf-keras==2.20.1
+transformers==4.46.3
+scikit-learn==1.9.1
+numpy==2.5.3
+pydantic==2.13.5
+requests==2.34.2
+python-multipart

@@ -1,0 +1,19 @@
+kind,model,n,accuracy,f1
+easy_negative,SkillBridge-EW (element-wise interaction + MLP),478,0.9644351464435147,
+easy_negative,SkillBridge-Hybrid (12 features + element-wise + MLP),478,0.8744769874476988,
+easy_negative,SkillBridge-12 (12 relational features + MLP),478,0.7949790794979079,
+easy_negative,SBERT cosine (no training),478,0.8870292887029289,
+easy_negative,TF-IDF + XGBoost,478,0.9037656903765691,
+easy_negative,Keyword overlap (ATS-style),478,0.9853556485355649,
+hard_negative,SkillBridge-EW (element-wise interaction + MLP),206,0.6699029126213593,
+hard_negative,SkillBridge-Hybrid (12 features + element-wise + MLP),206,0.5388349514563107,
+hard_negative,SkillBridge-12 (12 relational features + MLP),206,0.4563106796116505,
+hard_negative,SBERT cosine (no training),206,0.5,
+hard_negative,TF-IDF + XGBoost,206,0.2669902912621359,
+hard_negative,Keyword overlap (ATS-style),206,0.8155339805825242,
+positive,SkillBridge-EW (element-wise interaction + MLP),478,0.9414225941422594,0.9698275862068966
+positive,SkillBridge-Hybrid (12 features + element-wise + MLP),478,0.8702928870292888,0.930648769574944
+positive,SkillBridge-12 (12 relational features + MLP),478,0.7259414225941423,0.8412121212121212
+positive,SBERT cosine (no training),478,0.5878661087866108,0.7404479578392622
+positive,TF-IDF + XGBoost,478,0.8493723849372385,0.918552036199095
+positive,Keyword overlap (ATS-style),478,0.22594142259414227,0.36860068259385664

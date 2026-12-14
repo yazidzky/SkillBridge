@@ -1,0 +1,413 @@
+code,unit_title,occupations,n_elements
+B.06SML00.001.1,Mengidentifikasi Aspek dan Dampak Lingkungan,Env. Specialist,1
+B.06SML00.002.1,Menentukan Kewajiban Penaatan Lingkungan,Env. Specialist,1
+B.06SML00.003.1,Menyusun Kebijakan Lingkungan,Env. Specialist,1
+B.06SML00.004.1,Menetapkan Sasaran dan Program Lingkungan,Env. Planner,1
+B.06SML00.005.1,Melaksanakan Pengendalian Operasional Lingkungan,Env. Officer,1
+B.06SML00.006.1,Melaksanakan Audit Internal SML,Env. Auditor,1
+B.06SML00.007.1,Melakukan Tinjauan Manajemen SML,Manager,1
+C.29TDI01.001.1,Merumuskan Aspirasi Transformasi Industri 4.0,Manager,3
+C.29TDI01.002.1,Merumuskan Peluang Penerapan Transformasi Industri 4.0,Manager,3
+C.29TDI01.003.1,Merencanakan Transformasi Industri 4.0,Manager,3
+C.29TDI01.004.1,Melakukan Pilot Project Industri 4.0,Manager,2
+C.29TDI01.005.1,Mengevaluasi Implementasi Solusi Transformasi,Manager,2
+C.29TDI01.006.1,Mengevaluasi Dampak Penerapan Transformasi,Manager,2
+C.29TDI02.001.1,Merencanakan Rekayasa Kasus Bisnis Industri 4.0,Engineer,1
+C.29TDI02.002.1,Mengimplementasikan Kasus Bisnis,Engineer,1
+C.29TDI02.003.1,Melakukan Internalisasi Solusi Kasus Bisnis,Engineer,1
+C.29TDI03.001.1,Mengelola Smart Maintenance,Maintainer,1
+C.29TDI03.002.1,Menggunakan Digital Assistance,Maintainer,1
+C.29TDI03.003.1,Melakukan Predictive Maintenance,Maintainer,1
+E.360032.028.01,Melakukan Evaluasi Beban Usaha,Keuangan,6
+E.360034.001.01,Mengevaluasi Aspirasi Pemangku Kepentingan,Pengembangan Bisnis,3
+E.360034.008.01,Mengkaji Kondisi Eksternal,Manajemen,2
+E.360034.010.01,Menetapkan Sasaran Rencana Bisnis,Pengembangan Bisnis,1
+E.360034.012.01,Merumuskan Program Rencana Bisnis,Pengembangan,2
+E.360034.013.01,Menyusun Proyeksi Keuangan,Keuangan,1
+E.360034.014.01,Melakukan Analisis Rasio Keuangan,Keuangan,5
+E.360034.018.01,Melakukan Pengendalian Rencana Bisnis,Operasional,2
+E.360035.003.01,Mengelola Kewajiban Jangka Pendek dan Panjang,Keuangan,1
+E.360035.004.01,Menyusun Laporan Keuangan,Keuangan,1
+E.360035.005.01,Menghitung Beban Operasional dan Non Operasional,Keuangan,2
+E.360035.006.01,Menghitung Biaya Produksi,Keuangan,2
+E.360035.007.01,Menghitung Biaya Distribusi,Keuangan,1
+E.360035.008.01,Menghitung Penyusutan Aset,Keuangan,1
+E.360035.009.01,Menghitung Profitabilitas,Keuangan,1
+E.360035.010.01,Menghitung Likuiditas,Keuangan,2
+E.360035.011.01,Menghitung Solvabilitas,Keuangan,1
+E.360035.012.01,Menghitung Arus Kas (Cash Flow),Keuangan,2
+E.360035.013.01,Mengevaluasi Piutang Air,Keuangan,2
+E.360036.001.01,Menentukan Tim RPAM,RPAM,1
+E.360036.002.01,Membuat Rantai Pasok SPAM,RPAM,1
+E.360036.003.01,Menginvestigasi Risiko,RPAM,2
+E.360036.004.01,Membuat Daftar Tindakan Pengendalian,RPAM,2
+E.360036.005.01,Melakukan Reanalisis Risiko,RPAM,1
+E.360036.006.01,Menentukan Cara Pengawasan,RPAM,1
+E.360036.007.01,Pengawasan Progres Pemenuhan,RPAM,1
+E.360036.008.01,Membuat Rencana Perbaikan,RPAM,1
+E.360036.009.01,Melakukan Verifikasi RPAM,RPAM,1
+E.360036.010.01,Melakukan Tinjauan Manajemen,RPAM,1
+E.360036.011.01,Mengelola Dokumentasi RPAM,Operasional,1
+H.52LOG00.001.2,Menyusun Rencana Operasional Logistik,Operasional Logistik,2
+H.52LOG00.002.2,Melaksanakan Penerimaan Barang,Gudang (Warehouse),2
+H.52LOG00.003.2,Melaksanakan Penyimpanan Barang,Gudang (Warehouse),1
+H.52LOG00.004.2,Melaksanakan Administrasi Pergudangan,Admin Logistik; Gudang (Warehouse),2
+H.52LOG00.005.2,Melakukan Stok Opname,Gudang (Warehouse),2
+H.52LOG00.006.2,Melaksanakan Pengiriman Barang,Pengiriman (Shipping),1
+H.52LOG00.007.2,Mengelola Transportasi Logistik,Dispatcher; Pengiriman (Shipping),3
+H.52LOG00.008.2,Melakukan Pembelian Barang/Jasa,Pengadaan (Procurement),2
+H.52LOG00.009.2,Melakukan Evaluasi Kinerja Pemasok,Purchasing Officer,2
+H.52LOG00.011.2,Melaksanakan Penyerahan Barang kepada Pelanggan,Kurir/Driver,2
+H.52LOG00.012.2,Mengelola Biaya Logistik,Manajemen Logistik,1
+H.52LOG00.015.2,Mengelola Hubungan dengan Pelanggan,Manajemen Logistik,1
+H.52LOG00.018.2,Menentukan Tingkat Persediaan,Inventory Control,3
+H.52LOG00.019.2,Menangani Barang Berbahaya (B3),Operator Logistik,2
+H.52LOG00.020.2,Menerapkan K3 di Lingkungan Kerja,K3 Logistik,1
+H.52LOG00.021.2,Melakukan Pengemasan (Packing),Operasional Logistik,2
+H.52LOG00.022.2,Mengelola Pusat Distribusi,Distribusi; Warehouse Supervisor,3
+H.52LOG00.025.2,Mengurus Dokumen Ekspor-Impor,Ekspor Impor,1
+H.52LOG00.026.2,Mengelola Pengiriman Barang Internasional,Freight Forwarder,2
+H.52LOG00.028.2,Mengoperasikan Sistem Informasi Logistik,Teknologi Logistik,1
+H.52LOG00.030.2,Melakukan Kolaborasi Rantai Pasok,Manajemen Rantai Pasok,1
+H.52LOG00.031.2,Melakukan Analisis Rantai Pasok,Logistik Spesialis,2
+H.52LOG00.035.2,Mengelola Pengembalian Barang (Reverse Logistics),Analyst Logistik,2
+H.52LOG00.040.2,Menyusun Kebijakan Manajemen Rantai Pasok,Logistik Manager,2
+H.52LOG00.041.2,Mengelola Perencanaan Permintaan,Planner Logistik,2
+J.620100.001.1,Menulis Kode Program Secara Dasar,Programmer,3
+J.620100.002.1,Mendesain Struktur Data,Software Architect,2
+J.620100.004.1,Menggunakan Library atau Komponen Pre-existing,Programmer,2
+J.620100.005.1,Membuat Halaman Web Statis,Web Developer,2
+J.620100.006.1,Membuat Halaman Web Dinamis,Web Developer,2
+J.620100.007.1,Membuat Rancangan Basis Data,Database Dev,2
+J.620100.009.1,Mengonfigurasi Perangkat Jaringan,Network Eng.,2
+J.620100.012.1,Mengelola Sistem Operasi,Sys Admin,2
+J.620100.015.1,Memberikan Layanan Bantuan Teknis,IT Support,2
+J.620100.017.1,Melakukan Debugging,Programmer,1
+J.620100.018.1,Melakukan Identifikasi Spesifikasi Perangkat Lunak,System Analyst,2
+J.620100.019.1,Mengelola Repositori Kode Program,Programmer,2
+J.620100.021.1,Melakukan Pengujian Integrasi Perangkat Lunak,Quality Assurance,2
+J.620100.025.1,Melakukan Estimasi Upaya Pengembangan Perangkat Lunak,Project Manager,2
+J.620100.026.1,Membuat Dokumentasi Teknis Perangkat Lunak,Technical Writer,2
+J.620100.027.1,Melakukan Deployment Perangkat Lunak,DevOps Engineer,2
+J.620900.001.03,Menyusun Rancangan Pengamanan Informasi,Security Analyst,2
+J.620900.002.03,Mengoperasikan Piranti Lunak Keamanan,Security Engineer,2
+J.620900.004.03,Melakukan Pengaturan Akses Keamanan,System Administrator,2
+J.620900.008.03,Menangani Insiden Keamanan,Incident Responder,2
+J.620900.009.03,Melakukan Pemindaian Kerentanan,Vulnerability Researcher,2
+J.620900.012.03,Melakukan Audit Keamanan Informasi Internal,Security Auditor,2
+J.620900.015.02,Melakukan Akuisisi Data Digital,Forensic Analyst,2
+J.620900.019.02,Memberikan Sosialisasi Keamanan,Security Officer,2
+J.620900.021.01,Melakukan Konfigurasi Sistem Deteksi Intrusi (Intrusion Detection System),Security Engineer,2
+J.620900.021.02,Melakukan Analisis Risiko Keamanan,Risk Manager,2
+J.620900.022.01,Melakukan Pengujian Keamanan Jaringan (Network Security Testing),Cyber Security Specialist,2
+J.620900.023.01,Melakukan Konfigurasi Tembok Api (Firewall),Network Security,2
+J.62DDS00.001.1,Menentukan Objek Data,Data Scientist,2
+J.62DDS00.002.1,Memilih Sumber Data,Data Scientist,2
+J.62DDS00.003.1,Mengumpulkan Data,Data Scientist,2
+J.62DDS00.004.1,Menelaah Data,Data Scientist,2
+J.62DDS00.005.1,Membersihkan Data,Data Scientist,2
+J.62DDS00.006.1,Mengonstruksi Data,Data Scientist,2
+J.62DDS00.007.1,Membangun Model,Data Scientist,2
+J.62DDS00.008.1,Mengevaluasi Hasil Pemodelan,Data Scientist,2
+J.62DDS00.009.1,Mengomunikasikan Hasil,Data Scientist,2
+J.62DDS00.010.1,Membuat Laporan Akhir,Data Scientist,2
+J.62GIM00.001.2,Membuat Ide Konsep Game (Game Concept),Game Designer,1
+J.62GIM00.002.2,Membuat Mekanika Game,Game Designer,1
+J.62GIM00.003.2,Membuat Desain Level,Game Designer,1
+J.62GIM00.004.2,Membuat Sistem Ekonomi Game,Game Designer,1
+J.62GIM00.011.2,Membuat Desain Teknik Game (Game Technical Design),Game Designer,2
+J.62GIM00.013.2,Membuat Desain Narasi Game (Game Narrative Design),Game Designer,1
+J.62GIM00.020.2,Membuat Dokumen Perancangan Artistik (ADD),Game Artist,1
+J.62GIM00.021.2,Membuat Konsep Seni (Concept Art),Game Artist,1
+J.62GIM00.022.2,Membuat Aset Visual 2D,Game Artist,1
+J.62GIM00.023.2,Membuat Model Objek 3D,Game Artist,1
+J.62GIM00.024.2,Membuat Tekstur Objek 3D,Game Artist,1
+J.62GIM00.025.2,Membuat Sistem Tulang (Rigging),Game Artist,1
+J.62GIM00.026.2,Membuat Animasi Objek,Game Artist,1
+J.62GIM00.027.2,Membuat Efek Visual (VFX),Game Artist,1
+J.62GIM00.028.2,Membuat Desain Antarmuka (UI),Game Artist,1
+J.62GIM00.029.2,Membuat Level Environment,Game Artist,1
+J.62GIM00.030.2,Membuat Desain Audio Game,Game Artist,1
+J.62GIM00.033.2,Melakukan Integrasi Objek Statis ke Game Engine,Game Artist,1
+J.62GIM00.034.2,Melakukan Integrasi Animasi,Programmer,1
+J.62GIM00.035.2,Melakukan Integrasi Audio,Programmer,1
+J.62GIM00.036.2,Melakukan Integrasi UI,Programmer,1
+J.62GIM00.038.2,Mengimplementasikan AI,Programmer,1
+J.62GIM00.039.2,Mengimplementasikan Multiplayer,Programmer,1
+J.62GIM00.040.2,Mengimplementasikan Monetisasi,Programmer,1
+J.62GIM00.041.1,Menerapkan Standar Kualitas Pemrograman Game,Game Programmer,2
+J.62GIM00.042.1,Membuat Struktur Data,Programmer,1
+J.62GIM00.043.1,Menerapkan Mekanika Game,Programmer,1
+J.62GIM00.044.1,Mengimplementasikan User Interface,Game Programmer,1
+J.62GIM00.045.1,Mengintegrasikan Backend Service,Game Programmer,1
+J.62GIM00.046.2,Melakukan Proses Game Debugging,Game Programmer; Programmer,2
+J.62GIM00.047.2,Mengimplementasikan Optimasi Kinerja Game,Game Programmer; Programmer,2
+J.62GIM00.048.1,Menganalisis Kualitas Teknis Game,Quality Assurance,1
+J.62GIM00.049.1,Menganalisis Risiko Teknis Game,Technical Lead,2
+J.62GIM00.050.1,Melakukan Pembaharuan Video Game,LiveOps/DevOps,1
+J.62GIM00.051.2,Melakukan Analisis Pasar (Market Research),Product Manager,1
+J.62GIM00.052.2,Membuat Perencanaan Bisnis,Product Manager,1
+J.62GIM00.053.1,Mengelola Jadwal Produksi,Project Manager,1
+J.62GIM00.054.2,Menuliskan Spesifikasi atau User Story,Product Manager,2
+J.62GIM00.055.1,Membuat Rencana Pengujian,QA Tester,1
+J.62GIM00.056.1,Melakukan Pengujian Fungsional,QA Tester,1
+J.62GIM00.058.1,Mengelola Tim Pengembang,Project Manager,1
+J.62GIM00.059.2,Melakukan Analisis Data Performa Bisnis,Product Manager,1
+J.62GIM00.060.2,Mengarahkan Visi dan Identitas Game,Game Director,1
+J.62GIM00.061.1,Mengelola Komunitas,Community Manager,1
+J.62KAM00.001.2,Mengklasifikasikan Informasi yang Bersifat Rahasia,Cyber security,2
+J.62KAM00.002.1,Melaksanakan Pengamanan Informasi yang Bersifat Rahasia,Cyber security,2
+J.62KAM00.003.2,Melaksanakan Pengamanan Integritas Informasi,Cyber security,2
+J.62KAM00.004.2,Melaksanakan Validasi Integritas Informasi,Cyber security,3
+J.62KAM00.005.1,Melaksanakan Keberlangsungan Keamanan Informasi,Cyber security,2
+J.62KAM00.007.1,Menetapkan Metode Autentikasi,Cyber security,2
+J.62KAM00.009.1,Melaksanakan Autentikasi dalam Upaya Mencegah Pemalsuan Informasi,Cyber security,2
+J.62KAM00.010.1,Menentukan Aset Teknologi Informasi yang Dikontrol,Cyber security,2
+J.62KAM00.011.2,Melaksanakan Pengontrolan Akses Pengguna yang Berwenang,Cyber security,2
+J.62KAM00.013.2,Menyusun Rencana Pelaksanaan Pelindungan Fisik Keamanan Informasi,Cyber security,2
+J.62KAM00.014.2,Memetakan Profil Sumber Daya Manusia Keamanan Informasi,Cyber security,2
+J.62KAM00.015.1,Menyusun Dokumen Skrining Personel Keamanan Informasi,Cyber security,2
+J.62KI00.001.2,Menyusun Kebijakan Keamanan Informasi,Security Officer,2
+J.62KI00.002.2,Melakukan Analisis Risiko Keamanan Informasi,Risk Analyst,2
+J.62KI00.004.2,Melakukan Evaluasi Keamanan Informasi,Security Engineer,2
+J.62KI00.005.1,Menerapkan Kontrol Akses,Access Manager,2
+J.62KI00.007.2,Mengelola Keamanan Jaringan,Net-Sec Engineer,2
+J.62KI00.010.1,Melaksanakan Audit Keamanan Informasi Internal,Security Auditor,2
+J.62KI00.012.1,Menangani Insiden Keamanan Informasi,Incident Responder,2
+J.62KI00.015.1,Mengelola Kesadaran Keamanan Informasi,Awareness Officer,1
+J.62KI00.018.1,Menerapkan Proteksi Data Pribadi,Privacy Officer,2
+J.62KI00.021.1,Melakukan Pengujian Penetrasi,Pentester,1
+J.62KI00.022.1,Melakukan Penanganan Kerentanan,Security Officer,2
+J.62KI00.023.1,Melakukan Pemantauan Keamanan Informasi,Security Analyst,2
+J.62KI00.024.1,Melakukan Investigasi Insiden Keamanan Informasi,Forensic Analyst,2
+J.62KI00.025.1,Menyusun Rencana Kelangsungan Bisnis,BCP Specialist,2
+J.62KI00.026.1,Melakukan Mitigasi Risiko Keamanan Informasi,Risk Manager,1
+J.62KI00.027.1,Mengelola Kepatuhan Keamanan Informasi,Compliance Off.,2
+J.62KI00.028.1,Menerapkan Keamanan Perangkat Lunak,Security Eng.,1
+J.62KI00.029.1,Mengelola Keamanan Pihak Ketiga,Security Eng.,2
+J.62KI00.030.1,Mengelola Keamanan Data Besar (Big Data),Data Protection,1
+J.62KI00.031.1,Mengelola Keamanan Layanan Awan (Cloud Security),Cloud Security,1
+K.64LKM00.001.1,Melaksanakan Budaya Kerja dan Etika Bisnis,Operasional LKM,2
+K.64LKM00.003.1,Melakukan Analisis Kelayakan Pinjaman atau Pembiayaan,Analisis Pembiayaan,2
+K.64LKM00.005.1,Melakukan Transaksi Kas,Kasir/Teller LKM,2
+K.64LKM00.007.1,Melakukan Pemasaran Produk LKM,Pemasaran/AO,2
+K.64LKM00.009.1,Melakukan Penagihan Pinjaman atau Pembiayaan,Kolektor,2
+K.64LKM00.012.1,Menyusun Rencana Kerja dan Anggaran,Manajer LKM,2
+K.64LKM00.015.1,Menerapkan Manajemen Risiko LKM,Kepatuhan,2
+K.64LKM00.017.1,Menerapkan Program APU dan PPT,Compliance Officer,2
+K.64LKM00.020.1,Menyusun Laporan Keuangan LKM,Akuntansi,2
+K.64LKM00.021.1,Melakukan Audit Kepatuhan,Audit Internal,2
+K.64LKM00.022.1,Melakukan Supervisi Operasional,Manajemen LKM; Penyelia LKM,3
+K.64LKM00.023.1,Mengelola Teknologi Informasi LKM,Sistem Informasi,1
+K.64LKM00.024.1,Menerapkan Prinsip Tata Kelola yang Baik (GCG),Tata Kelola,1
+K.64LKM00.025.1,Melakukan Identifikasi Peraturan Terkini,Kepatuhan,1
+K.64LKM00.026.1,Mengelola Pengembangan Kompetensi Pegawai,SDM LKM,1
+K.64SPP01.001.1,Melaksanakan Penyelenggaraan Transfer Dana,Penyelenggara Transfer Dana,2
+K.64SPP01.008.1,Melaksanakan Pertukaran Data Kliring,Operasional Kliring,2
+K.64SPP01.015.1,Mengelola Infrastruktur Sistem Pembayaran,IT Support Keuangan,2
+K.64SPP01.018.1,Mengelola Keamanan Infrastruktur SP,IT Security,2
+K.64SPP01.020.1,Melakukan Setelmen Transaksi,Settlement Officer,2
+K.64SPP01.025.1,Mengelola Likuiditas Harian,Treasury Operations,2
+K.64SPP01.031.1,Melaksanakan Monitoring Sistem Pembayaran,Operasional Sistem,2
+K.64SPP01.033.1,Melakukan Penanganan Pengaduan Konsumen,Layanan Pelanggan,2
+K.64SPP01.035.1,Memberikan Layanan Edukasi Konsumen,Customer Support,2
+K.64SPP01.040.1,Mengelola Alat Pembayaran Menggunakan Kartu (APMK),Operasional Kartu,2
+K.64SPP01.042.1,Melaksanakan Kliring Berjadwal,Penyelenggara Kliring,2
+K.64SPP01.045.1,Mengelola Penagihan Transaksi Gagal,Officer Penagihan,2
+K.64SPP01.050.1,Mengembangkan Produk Layanan Pembayaran Digital,Business Analyst,2
+K.64SPP01.055.1,Mengelola Layanan Merchant,Merchant Relation,2
+K.64SPP01.060.1,Mengelola Konektivitas Antar Bank,IT Network,2
+K.64SPP01.062.1,Mengelola Transaksi Pembayaran Berbasis QR Code,Penyelenggara QRIS,2
+K.64SPP01.065.1,Mengelola Penempatan Dana di Bank Sentral,Treasury Officer,2
+K.64SPP01.070.1,Menerapkan Prinsip Syariah pada Sistem Pembayaran,Layanan Syariah,2
+K.64SPP01.075.1,Mengelola Keamanan Kode Aplikasi SP,App Developer,2
+K.64SPP01.080.1,Mengelola Data Transaksi Sistem Pembayaran,Data Analyst,2
+K.64SPP01.082.1,Mengelola Antarmuka Layanan Pembayaran,Customer Experience,2
+K.64SPP01.085.1,Mengelola Operasional Uang Elektronik,E-Wallet Admin,2
+K.64SPP01.090.1,Melakukan Layanan Kiriman Uang Luar Negeri,Remittance Clerk,2
+K.64SPP01.092.1,Melaporkan Data Transaksi ke Regulator,Reporting Officer,2
+K.64SPP01.095.1,Mengelola Jaringan Komunikasi Data Keuangan,Network Admin,2
+K.64SPP01.100.1,Melakukan Pembayaran Pajak Transaksi,Finance Officer,2
+K.64SPP02.003.1,Melakukan Penanganan Uang Rupiah,Kasir/Teller,2
+K.64SPP02.010.1,Melaksanakan Pengiriman Uang Tunai,Pengelola Kas (Cash in Transit),2
+K.64SPP02.015.1,Melakukan Pemrosesan Uang Rupiah,Pengelolaan Uang,2
+K.64SPP02.022.1,Melakukan Pengisian Kas Mesin ATM/CRM,Kasir ATM/CRM,2
+K.64SPP02.025.1,Mengelola Penyimpanan Uang Tunai di Khazanah,Vault Officer,2
+K.64SPP02.030.1,Mengelola Distribusi Uang Rupiah,Logistik Uang,2
+K.64SPP02.040.1,Melakukan Pengawalan Uang Tunai,Security Guard,2
+K.64SPP02.045.1,Melakukan Kontrol Kualitas Uang Rupiah,Quality Control,2
+K.64SPP02.050.1,Mengelola Inventori Perlengkapan Kas,Logistik,2
+K.64SPP02.055.1,Melakukan Pemeliharaan Mesin Pengolah Uang,Asset Manager,2
+K.64SPP03.005.1,Melakukan Audit Operasional Sistem Pembayaran,Audit Internal,2
+K.64SPP03.012.1,Melakukan Manajemen Risiko Operasional,Risk Management,2
+K.64SPP03.018.1,Melakukan Audit Keamanan Informasi Sistem Pembayaran,Audit Teknologi,2
+K.64SPP03.022.1,Melakukan Manajemen Risiko Likuiditas,Risk Analyst,2
+K.64SPP03.023.1,Melakukan Manajemen Risiko Kredit,Risk Analyst,2
+K.64SPP03.025.1,Mengelola Rencana Kelangsungan Bisnis,Business Continuity,2
+K.64SPP03.030.1,Melakukan Audit Kepatuhan Anti Pencucian Uang,Internal Auditor,2
+K.64SPP03.040.1,Melakukan Analisis Strategi Bisnis SP,Business Strategist,2
+K.64SPP03.045.1,Melakukan Audit Risiko Reputasi,Risk Auditor,2
+K.64SPP04.002.1,Menerapkan Program APU dan PPT,Compliance Officer,2
+K.64SPP04.005.1,Melakukan Deteksi Fraud pada Transaksi Elektronik,Anti Fraud Officer,2
+K.64SPP04.010.1,Menelaah Kepatuhan Regulasi Sistem Pembayaran,Legal/Compliance,2
+K.64SPP04.015.1,Menyusun Perjanjian Kerja Sama (PKS),Legal Officer,2
+K.64SPP04.020.1,Mengelola Etika Bisnis Sistem Pembayaran,Operational Manager,2
+M.69PTA00.001.3,Memproses Entri Jurnal,Teknisi Akuntansi,3
+M.69PTA00.002.1,Mengelola Akun Dalam Laporan Keuangan,Teknisi Akuntansi,3
+M.69PTA00.003.3,Memproses Buku Besar,Teknisi Akuntansi,3
+M.69PTA00.004.3,Menyusun Laporan Keuangan Entitas Tunggal untuk Skala UMKM,Teknisi Akuntansi,2
+M.69PTA00.005.3,Menyusun Laporan Keuangan UMKM dengan Aplikasi Komputer,Teknisi Akuntansi,2
+M.69PTA00.006.1,Menyusun Laporan Keuangan Entitas Tunggal Keseluruhan Skala Usaha,Teknisi Akuntansi,1
+M.69PTA00.013.1,Melakukan Pemenuhan Pajak Orang Pribadi,Teknisi Akuntansi,1
+M.69PTA00.016.1,Memberikan Dukungan Penilaian Risiko,Teknisi Akuntansi,2
+M.69PTA00.018.1,Dukungan Penyusunan Laporan Auditor Independen,Teknisi Akuntansi,1
+M.70DAN00.001.1,Mengidentifikasi Masalah Bisnis,Data Analyst,2
+M.70DAN00.002.1,Menentukan Kebutuhan Data,Data Analyst,2
+M.70DAN00.003.1,Mengumpulkan Data,Data Analyst,1
+M.70DAN00.004.1,Menelaah Data,Data Analyst,1
+M.70DAN00.005.1,Membersihkan Data,Data Analyst,2
+M.70DAN00.006.1,Mengonstruksi Data,Data Analyst,1
+M.70DAN00.007.1,Menganalisis Data Menggunakan Statistik,Data Analyst,1
+M.70DAN00.008.1,Menganalisis Data Menggunakan Alat Pemodelan,Data Analyst,2
+M.70DAN00.009.1,Mengevaluasi Hasil Analisis,Data Analyst,2
+M.70DAN00.010.1,Melakukan Visualisasi Data,Data Analyst,2
+M.70DAN00.011.1,Membuat Laporan Hasil Analisis,Data Analyst,1
+M.70DAN00.012.1,Mengelola Keamanan dan Privasi Data,Data Analyst,1
+M.70DAN00.013.1,Melakukan Penjaminan Kualitas Analisis,Data Analyst,1
+M.70DAN00.014.1,Memberikan Dukungan Pengambilan Keputusan,Data Analyst,1
+M.70KMP00.001.1,Melaksanakan Analisis Situasi Pasar,Konsultan Pemasaran,2
+M.70KMP00.002.1,Merumuskan Strategi Pemasaran,Pakar Strategi,2
+M.70KMP00.003.1,Mengelola Strategi Merek,Brand Analyst,2
+M.70KMP00.004.1,Merencanakan Pengembangan Produk Baru,Product Manager,2
+M.70KMP00.005.1,Mengelola Komunikasi Pemasaran Terpadu,Marketing Communication,2
+M.70KMP00.008.1,Melaksanakan Pemasaran Digital,Digital Strategist,2
+M.70KMP00.010.1,Mengelola Hubungan Pelanggan (CRM),Customer Relation,2
+M.70KMP00.012.1,Mengelola Manajemen Penjualan,Sales Manager,2
+M.70KMP00.015.1,Mengelola Saluran Distribusi,Distribution Planner,2
+M.70KMP00.020.1,Melakukan Riset Pemasaran Primer,Market Researcher,2
+M.70KMP00.021.1,Melaksanakan Komunikasi Pemasaran,Pemasaran,1
+M.70KMP00.022.1,Memberikan Layanan Pelanggan,Layanan Pelanggan,1
+M.70KMP00.023.1,Mengelola Konten Media Sosial,Pemasaran Digital,1
+M.70KMP00.024.1,Melakukan Presentasi Penjualan,Operasional Sales,1
+M.70KMP00.025.1,Melakukan Pemantauan Harga Pasar,Analis Pasar,1
+M.70KMP00.026.1,Mengelola Program Promosi Penjualan,Promosi,1
+M.70KMP00.027.1,Mengelola Administrasi Penjualan,Sales Admin,1
+M.70KMP00.028.1,Mempertahankan Klien Strategis,Account Manager,1
+M.70KMP00.029.1,Mengelola Iklan Berbayar Daring,Pemasaran Digital,1
+M.70KMP00.030.1,Melakukan Analisis Segmentasi Pasar,Analis Pemasaran,1
+M.70KMP00.031.1,Mengoordinasikan Aktivitas Aktivasi Merek,Operasional Pemasaran,1
+M.70KMP00.032.1,Mencapai Target Penjualan,Manajer Pemasaran,1
+M.70MKT00.001.1,Melaksanakan Penjualan Produk,Sales Operation,2
+M.70MKT00.002.1,Menangani Keberatan Pelanggan,Sales Operation,2
+M.70MKT00.005.1,Melakukan Riset Pemasaran,Market Research,2
+M.70MKT00.007.1,Mengelola Ekuitas Merek,Brand Management,2
+M.70MKT00.009.1,Melakukan Pemasaran Digital,Digital Marketing,2
+M.70MKT00.012.1,Memberikan Layanan Prima,Customer Service,2
+M.70MKT00.015.1,Mengembangkan Produk Baru,Product Development,2
+M.70MKT00.018.1,Mengelola Tenaga Penjual,Sales Management,2
+M.70MKT00.021.1,Menyusun Rencana Pemasaran,Strategic Marketing,2
+M.70MKT00.025.1,Menetapkan Harga Jual,Pricing Management,2
+M.70MKT00.026.1,Mengelola Saluran Distribusi,Trade Marketing,2
+M.70MKT00.027.1,Mengelola Komunikasi Pemasaran Terpadu,Marketing Comm.,2
+M.70MKT00.028.1,Mengelola Manajemen Hubungan Pelanggan (CRM),CRM Specialist,2
+M.70MKT00.029.1,Mengelola Aktivitas Promosi Penjualan,Events & Promo,2
+M.70MKT00.030.1,Melakukan Analisis Penjualan,Sales Analyst,2
+M.70MKT00.031.1,Melakukan Analisis Peluang Bisnis Baru,Business Dev.,1
+M.70MKT00.032.1,Menyusun Strategi Kemitraan Bisnis,Business Dev.,1
+M.70SDM01.017.2,Melakukan Proses Rekrutmen ,Manajemen SDM,2
+M.70SDM01.023.2,Menyusun Sistem Remunerasi ,Manajemen SDM,2
+M.70SDM01.029.2,Mengelola Proses Penilaian Kinerja Individu ,Manajemen SDM,2
+M.70SDM01.035.2,Merancang Model dan Kamus Kompetensi ,Manajemen SDM,1
+M.70SDM01.037.2,Menyusun Kelompok Pekerja Bertalenta (Talent Pool) ,Manajemen SDM,2
+M.70SDM01.059.2,Melakukan Administrasi Penerapan Kebijakan MSDM ,Manajemen SDM,2
+M.71IEN00.001.1,Melaksanakan Praktik Keinsinyuran dengan Etika dan Profesionalisme,Insinyur Elektro,1
+M.71IEN00.002.1,Melakukan Komunikasi Teknis yang Efektif,Insinyur Elektro,1
+M.71IEN00.003.1,Menerapkan Prinsip K3LL di Tempat Kerja,Insinyur Elektro,1
+M.71IEN00.004.1,Melakukan Perencanaan Sistem Tenaga Listrik,Insinyur Elektro,1
+M.71IEN00.005.1,Melakukan Desain Instalasi Listrik Industri,Insinyur Elektro,1
+M.71IEN00.006.1,Menerapkan Sistem Kontrol dan Automasi,Insinyur Elektro,1
+M.71IEN00.007.1,Melakukan Analisis Aliran Daya dan Hubung Singkat,Insinyur Elektro,1
+M.71IEN00.008.1,Merancang Sistem Proteksi Tenaga Listrik,Insinyur Elektro,1
+M.71IEN00.009.1,Melakukan Studi Kelayakan Proyek Elektro,Insinyur Elektro,1
+M.71IEN00.010.1,Mengelola Manajemen Proyek Teknik Elektro,Insinyur Elektro,1
+M.71IEN00.011.1,Melakukan Pengadaan Barang dan Jasa Teknik,Insinyur Elektro,1
+M.71IEN00.012.1,Melaksanakan Supervisi Konstruksi Elektro,Insinyur Elektro,1
+M.71IEN00.013.1,Melakukan Testing dan Commissioning Sistem,Insinyur Elektro,1
+M.71IEN00.014.1,Mengelola Operasi Sistem Tenaga Listrik,Insinyur Elektro,1
+M.71IEN00.015.1,Melakukan Pemeliharaan Peralatan Listrik,Insinyur Elektro,1
+M.71IEN00.016.1,Melakukan Audit Energi,Insinyur Elektro,1
+M.71IEN00.017.1,Menerapkan Standar dan Regulasi Ketenagalistrikan,Insinyur Elektro,1
+M.71IEN00.018.1,Merancang Sistem Energi Terbarukan,Insinyur Elektro,1
+M.71IEN00.019.1,Menggunakan Perangkat Lunak Teknik Elektro,Insinyur Elektro,1
+M.71IEN00.020.1,Mengelola Rantai Pasok Keinsinyuran,Insinyur Elektro,1
+M.71IEN01.001.1,Melaksanakan Praktik Keinsinyuran dengan Etika dan Profesionalisme,Insinyur Teknik Industri,1
+M.71IEN01.002.1,Melakukan Komunikasi Teknis yang Efektif,Insinyur Teknik Industri,1
+M.71IEN01.003.1,Menerapkan Prinsip K3LL di Tempat Kerja,Insinyur Teknik Industri,1
+M.71IEN01.004.1,Melakukan Analisis dan Perancangan Sistem Kerja,Industrial Engineer,2
+M.71IEN01.005.1,Melakukan Perencanaan dan Pengendalian Produksi,Industrial Engineer,1
+M.71IEN01.006.1,Mengelola Manajemen Kualitas,Industrial Engineer,2
+M.71IEN01.007.1,Melakukan Analisis Ekonomi Teknik,Industrial Engineer,1
+M.71IEN01.008.1,Mengelola Rantai Pasok (Supply Chain),Industrial Engineer,1
+M.71IEN01.009.1,Merancang Sistem Informasi Industri,Industrial Engineer,1
+M.71IEN01.010.1,Melakukan Pemodelan dan Simulasi Sistem,Industrial Engineer,1
+M.71IEN01.011.1,Mengelola Proyek Teknik Industri,Industrial Engineer,1
+M.71IEN01.012.1,Menerapkan Manajemen Inovasi dan Teknologi,Insinyur Profesional,1
+M.71IEN01.013.1,Melakukan Strategi Organisasi dan Bisnis,Insinyur Profesional,1
+M.71IEN01.014.1,Melakukan Perancangan Produk,Industrial Engineer,1
+M.71IEN01.015.1,Melakukan Pengelolaan Logistik,Industrial Engineer,1
+M.71IEN01.016.1,Mengelola Fasilitas Industri,Industrial Engineer,1
+M.71IEN01.017.1,Melaksanakan Ergonomi di Lingkungan Kerja,Industrial Engineer,1
+M.71IEN01.018.1,Mengelola Sumber Daya Manusia Teknik,Insinyur Teknik Industri,1
+M.741000.001.02,Mengaplikasikan Prinsip Dasar Desain,Desainer Grafis,2
+M.741000.002.03,Mengoperasikan Perangkat Lunak Desain,Desainer Grafis,2
+M.741000.005.02,Menyusun Background/Latar Belakang,Desainer Grafis,2
+M.741000.006.01,Melaksanakan Penulisan Kreatif (Copywriting),Desainer Grafis,2
+M.741000.007.01,Melaksanakan Penulisan Teknis (Scriptwriting),Desainer Grafis,1
+M.741000.008.02,Menetapkan Strategi Desain,Desainer Grafis,1
+M.741000.009.02,Mengarahkan Tim Kreatif,Art Director,2
+M.741000.010.01,Mengelola Proyek Desain,Project Manager,2
+M.741000.011.01,Menetapkan Konsep Desain,Senior Desainer,2
+M.741000.012.01,Membuat Purwarupa (Prototyping),Desainer Grafis,2
+M.741000.013.01,Mempresentasikan Karya Desain,Desainer Grafis,2
+M.74MAB02.003.1,Melakukan Warming Up atas Unit Alat Berat,Mekanik,1
+M.74MAB02.008.1,Melakukan Periodic Maintenance Clinic (PMC) Dump Truck,Mekanik,1
+M.74MAB02.009.1,Melakukan PMC pada Wheel Loader,Mekanik,1
+M.74MAB02.011.1,Melakukan PMC pada Soil Stabilizer,Mekanik,2
+M.74MAB02.012.1,Melakukan PMC pada Mobile Crane,Mekanik,1
+M.74MAB02.013.1,Melakukan PMC pada Forklift,Mekanik,1
+M.74MAB02.015.1,Melakukan PMC pada Traktor Pertanian,Mekanik,1
+M.74MAB02.018.1,Melakukan Overhaul Engine,Mekanik,1
+M.74MAB02.022.1,Melakukan Penggantian Unit Axle,Mekanik,1
+M.74MAB02.036.1,Melakukan Overhaul Suspension Dump Truck,Mekanik,1
+TIK.PR01.001.01,Membuat Algoritma Pemrograman Dasar,Programmer,2
+TIK.PR01.002.01,Menerapkan Etika Profesi Programmer,Programmer,1
+TIK.PR02.001.01,Menggunakan Struktur Data,Programmer,2
+TIK.PR02.002.01,Membuat Program Dasar,Programmer,2
+TIK.PR02.003.01,Melaksanakan Pengujian Unit Program,Programmer,2
+TIK.PR02.004.01,Melaksanakan Pengujian Integrasi,Tester,1
+TIK.PR02.005.01,Melakukan Identifikasi Library Komponen,System Analyst,2
+TIK.PR02.006.01,Mendefinisikan Spesifikasi Program,Analyst,1
+TIK.PR02.007.01,Membuat Laporan Data,Data Analyst,1
+TIK.PR02.008.01,Membuat Struktur Database,Database Dev,2
+TIK.PR02.009.01,Mengoptimalkan Query Database,DB Admin,1
+TIK.PR02.010.1,Menulis Program Lanjut,Programmer,2
+TIK.PR02.011.01,Membuat Program Perangkat Bergerak,Mobile Dev,2
+TIK.PR02.012.01,Menggunakan Framework Pemrograman,Programmer,1
+TIK.PR02.013.01,Melakukan Refactoring Kode,Programmer,1
+TIK.PR02.014.01,Mengintegrasikan Sistem Database,Integrator,1
+TIK.PR02.015.01,Membuat Halaman Statis Web,Web Developer,2
+TIK.PR02.016.01,Membuat Antarmuka Pengguna (GUI),UI/UX Designer,1
+TIK.PR02.017.01,Membuat Prototype Aplikasi,Analyst,1
+TIK.PR02.018.01,Membuat Konektivitas Antar Sistem,Integrator,1
+TIK.PR02.019.01,Membuat Skrip Sisi Server (Backend),Web Developer,1
+TIK.PR02.020.01,Melakukan Debugging,Programmer,2
+TIK.PR02.021.01,Membuat Desain Sistem,System Analyst,1
+TIK.PR02.022.01,Membuat Dokumentasi Kode Program,Documentator,1
+TIK.PR02.023.01,Melakukan Instalasi Program,Programmer,1
+TIK.PR02.024.01,Memberikan Dukungan Teknis,Programmer,1
+TIK.PR02.025.01,Menerapkan Keamanan Kode Program,Security Prog.,1
+TIK.PR02.026.01,Menerapkan Enkripsi Data,Security Prog.,1
+TIK.PR03.001.01,Mengelola Konfigurasi Perangkat Lunak,Programmer,1
+TIK.PR03.002.01,Mengelola Lingkungan Pengujian,DevOps,1
+TIK.PR04.001.01,Mengevaluasi Teknologi Pemrograman,Software Architect,1
+TIK.PR05.001.01,Melakukan Pemeliharaan Sistem,Programmer,1

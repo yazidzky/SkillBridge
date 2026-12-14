@@ -1,0 +1,19 @@
+{
+  "cv_total_raw": 10000,
+  "jobs_total_raw": 2516,
+  "cv_per_cluster": {
+    "Programmer": 1592,
+    "Data": 326,
+    "Finance": 252,
+    "Cyber Security": 216
+  },
+  "jobs_per_cluster": {
+    "Programmer": 1480,
+    "Finance": 332,
+    "Data": 90,
+    "Cyber Security": 20
+  },
+  "uiux_job_postings_found": 0,
+  "cv_words_mean": 20.74685666387259,
+  "job_words_mean": 47.22892819979188
+}
